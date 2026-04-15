@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Page Not Found — Jungle Theater</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+
+  <!-- ── Navigation ─────────────────────────────────────── -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">
+      Jungle Theater
+    </a>
+    <ul class="nav-links">
+      <li><a href="season.html">Season</a></li>
+      <li><a href="series.html">Series &amp; More</a></li>
+      <li><a href="boxoffice.html">Box Office</a></li>
+      <li><a href="visit.html">Plan Your Visit</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="donate.html">Support</a></li>
+      <li><a href="news.html">News &amp; Blog</a></li>
+      <li class="nav-cta"><a href="rent.html">Rent Our Space</a></li>
+    </ul>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
+      <span class="theme-toggle-icon"></span>
+      <span class="theme-toggle-label">Light</span>
+    </button>
+    <div class="nav-hamburger" role="button" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="nav-mobile">
+    <a href="season.html">Season</a>
+    <a href="series.html">Series &amp; More</a>
+    <a href="boxoffice.html">Box Office</a>
+    <a href="visit.html">Plan Your Visit</a>
+    <a href="about.html">About</a>
+    <a href="donate.html">Support</a>
+    <a href="news.html">News &amp; Blog</a>
+    <a href="rent.html" class="nav-mobile-cta">Rent Our Space</a>
+    <button class="theme-toggle nav-mobile-theme" id="themeToggleMobile" aria-label="Toggle light/dark mode">
+      <span class="theme-toggle-icon"></span>
+      <span class="theme-toggle-label">Light</span>
+    </button>
+  </div>
+
+  <!-- ── 404 Hero ────────────────────────────────────────── -->
+  <section class="page-hero" style="text-align: center; padding: 160px 0 120px; border-bottom: 1px solid var(--border);">
+    <div class="container">
+      <p class="label" style="margin-bottom: 20px;">Error 404</p>
+      <div style="font-family: var(--font-display); font-size: clamp(6rem, 20vw, 14rem); line-height: 1; color: var(--accent); letter-spacing: -0.02em; opacity: 0.9; margin-bottom: 32px;">404</div>
+      <h1 style="font-size: clamp(2rem, 5vw, 3.8rem); margin-bottom: 24px;">Lost in the Wings</h1>
+      <p style="font-size: 1.1rem; max-width: 520px; margin: 0 auto 40px; color: var(--text-muted);">The page you're looking for has exited stage left. Let's get you back to the show.</p>
+      <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+        <a href="index.html" class="btn btn-primary">Go Home</a>
+        <a href="season.html" class="btn btn-outline">See What's On</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer Photo Strip ───────────────────────────────── -->
+  <div class="footer-photo-strip">
+    <a href="boxoffice.html" class="footer-photo-card">
+      <div class="footer-photo-card-img" style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1538596281419-YX9HJC81HEERZ3EL8FPB/Jungle+Exterior.jpg?format=2500w');"></div>
+      <div class="footer-photo-card-content">
+        <h3>Box Office</h3>
+        <div class="footer-photo-card-cta"><span>Get Tickets</span><span>→</span></div>
+      </div>
+    </a>
+    <a href="season.html" class="footer-photo-card">
+      <div class="footer-photo-card-img" style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1764788916057-HW3V1YKI3IKL8F1DSCZC/DFO-Press-3.jpg');"></div>
+      <div class="footer-photo-card-content">
+        <h3>What's On Stage</h3>
+        <div class="footer-photo-card-cta"><span>See the Season</span><span>→</span></div>
+      </div>
+    </a>
+    <a href="donate.html" class="footer-photo-card">
+      <div class="footer-photo-card-img" style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1669154424169-F3VXWK389EZ58JSNKI6D/GK+Press+2.jpg?format=2500w');"></div>
+      <div class="footer-photo-card-content">
+        <h3>Support the Jungle</h3>
+        <div class="footer-photo-card-cta"><span>Donate Today</span><span>→</span></div>
+      </div>
+    </a>
+  </div>
+
+  <!-- ── Footer ──────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="font-size:1.1rem;">
+            <div class="nav-logo-mark">J</div>
+            Jungle Theater
+          </a>
+          <p>Bold live theater that connects and inspires. Located in the Lyn-Lake neighborhood of Minneapolis since 1991.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Twitter">tw</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Theater</h5>
+          <ul>
+            <li><a href="season.html">Current Season</a></li>
+            <li><a href="series.html">Series &amp; More</a></li>
+            <li><a href="boxoffice.html">Box Office</a></li>
+            <li><a href="flexpass.html">FlexPass</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Rent Our Space</h5>
+          <ul>
+            <li><a href="rent.html#main-stage">The Stage</a></li>
+            <li><a href="rent.html#studio">The Studio</a></li>
+            <li><a href="rent.html#lobby">The Lobby</a></li>
+            <li><a href="rent.html#inquiry">Make an Inquiry</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Visit</h5>
+          <ul>
+            <li><a href="visit.html">2951 Lyndale Ave S</a></li>
+            <li><a href="visit.html">Minneapolis, MN 55408</a></li>
+            <li><a href="visit.html">Plan Your Visit</a></li>
+            <li><a href="visit.html">Accessibility</a></li>
+            <li><a href="visit.html">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Jungle Theater. All rights reserved.</span>
+        <span>Non-profit 501(c)(3) · Minneapolis, MN</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=12"></script>
+</body>
+</html>

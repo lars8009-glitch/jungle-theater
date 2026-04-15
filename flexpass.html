@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>FlexPass — Jungle Theater</title>
+  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="flexpass.css?v=1" />
+</head>
+<body>
+
+  <!-- ── Navigation ─────────────────────────────────────── -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">Jungle Theater</a>
+    <ul class="nav-links">
+      <li><a href="season.html">Season</a></li>
+      <li><a href="series.html">Series &amp; More</a></li>
+      <li><a href="boxoffice.html">Box Office</a></li>
+      <li><a href="visit.html">Plan Your Visit</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="donate.html">Support</a></li>
+      <li><a href="news.html">News &amp; Blog</a></li>
+      <li class="nav-cta"><a href="rent.html">Rent Our Space</a></li>
+    </ul>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
+      <span class="theme-toggle-icon"></span>
+      <span class="theme-toggle-label">Light</span>
+    </button>
+    <div class="nav-hamburger" role="button" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="nav-mobile">
+    <a href="season.html">Season</a>
+    <a href="series.html">Series &amp; More</a>
+    <a href="boxoffice.html">Box Office</a>
+    <a href="visit.html">Plan Your Visit</a>
+    <a href="about.html">About</a>
+    <a href="donate.html">Support</a>
+    <a href="news.html">News &amp; Blog</a>
+    <a href="rent.html" class="nav-mobile-cta">Rent Our Space</a>
+    <button class="theme-toggle nav-mobile-theme" id="themeToggleMobile" aria-label="Toggle light/dark mode">
+      <span class="theme-toggle-icon"></span>
+      <span class="theme-toggle-label">Light</span>
+    </button>
+  </div>
+
+  <!-- ── Hero ───────────────────────────────────────────── -->
+  <section class="page-hero flexpass-hero">
+    <div class="container">
+      <p class="label">The Best Way to See the Season</p>
+      <h1>Flex<br>Pass</h1>
+      <p class="flexpass-hero-sub">Maximum flexibility, maximum savings. Choose your shows, choose your dates — on your schedule.</p>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── How It Works ───────────────────────────────────── -->
+  <section class="section-sm flexpass-how-section">
+    <div class="container">
+      <p class="label">Simple as 1-2-3</p>
+      <h2>How It Works</h2>
+      <div class="flexpass-steps fade-in">
+        <div class="flexpass-step">
+          <div class="flexpass-step-number">1</div>
+          <h4>Choose Your Pass</h4>
+          <p>Pick 3-show or 5-show — whatever fits your season.</p>
+        </div>
+        <div class="flexpass-step">
+          <div class="flexpass-step-number">2</div>
+          <h4>Pick Your Shows</h4>
+          <p>Choose from any mainstage production in the current season.</p>
+        </div>
+        <div class="flexpass-step">
+          <div class="flexpass-step-number">3</div>
+          <h4>Book When Ready</h4>
+          <p>Reserve your seats when it works for you — no rush, no pressure.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── Pricing Tiers ──────────────────────────────────── -->
+  <section class="section flexpass-pricing-section">
+    <div class="container">
+      <p class="label">Choose Your FlexPass</p>
+      <h2>Pricing</h2>
+      <p class="flexpass-pricing-intro">Two options, both built around your schedule. Every FlexPass includes the flexibility to see the season your way.</p>
+
+      <div class="flexpass-pricing-grid fade-in">
+
+        <!-- 3-Show -->
+        <div class="flexpass-card">
+          <div class="flexpass-card-header">
+            <h3>3-Show FlexPass</h3>
+            <div class="flexpass-price">$99</div>
+            <p class="flexpass-savings">Save up to 40%</p>
+          </div>
+          <ul class="flexpass-benefits">
+            <li><span class="flexpass-check">&#10003;</span> 3 ticket vouchers for any mainstage show</li>
+            <li><span class="flexpass-check">&#10003;</span> Exchangeable dates — swap anytime</li>
+            <li><span class="flexpass-check">&#10003;</span> Use all at once or spread across the season</li>
+            <li><span class="flexpass-check">&#10003;</span> Guest tickets at member pricing</li>
+          </ul>
+          <a href="boxoffice.html" class="btn btn-primary flexpass-card-btn">Get 3-Show Pass</a>
+        </div>
+
+        <!-- 5-Show -->
+        <div class="flexpass-card flexpass-card-featured">
+          <div class="flexpass-badge">Best Value</div>
+          <div class="flexpass-card-header">
+            <h3>5-Show FlexPass</h3>
+            <div class="flexpass-price">$149</div>
+            <p class="flexpass-savings">Save up to 50%</p>
+          </div>
+          <ul class="flexpass-benefits">
+            <li><span class="flexpass-check">&#10003;</span> 5 ticket vouchers for any mainstage show</li>
+            <li><span class="flexpass-check">&#10003;</span> Exchangeable dates — swap anytime</li>
+            <li><span class="flexpass-check">&#10003;</span> Use all at once or spread across the season</li>
+            <li><span class="flexpass-check">&#10003;</span> Priority booking before general public</li>
+            <li><span class="flexpass-check">&#10003;</span> Guest tickets at member pricing</li>
+          </ul>
+          <a href="boxoffice.html" class="btn btn-primary flexpass-card-btn">Get 5-Show Pass</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── Member Benefits ────────────────────────────────── -->
+  <section class="section-sm flexpass-benefits-section">
+    <div class="container">
+      <p class="label">More Than Tickets</p>
+      <h2>Member Benefits</h2>
+      <p class="flexpass-benefits-intro">Every FlexPass comes with perks that make your experience even better.</p>
+
+      <div class="flexpass-perks-grid fade-in">
+        <div class="flexpass-perk">
+          <div class="flexpass-perk-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0114.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0020.49 15"/></svg></div>
+          <h4>Unlimited Exchanges</h4>
+          <p>Plans change — we get it. Swap your dates anytime, no fees, no questions asked.</p>
+        </div>
+        <div class="flexpass-perk">
+          <div class="flexpass-perk-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+          <h4>Priority Seating</h4>
+          <p>Book your seats before the general public. First pick on the best nights.</p>
+        </div>
+        <div class="flexpass-perk">
+          <div class="flexpass-perk-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9a3 3 0 000 6v2a2 2 0 002 2h16a2 2 0 002-2v-2a3 3 0 000-6V7a2 2 0 00-2-2H4a2 2 0 00-2 2v2z"/><line x1="12" y1="7" x2="12" y2="17"/></svg></div>
+          <h4>Guest Tickets</h4>
+          <p>Bringing a friend? Add extra tickets at exclusive member pricing anytime.</p>
+        </div>
+        <div class="flexpass-perk">
+          <div class="flexpass-perk-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <h4>Insider Updates</h4>
+          <p>Early announcements, behind-the-scenes news, and exclusive invites throughout the season.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── FAQ ────────────────────────────────────────────── -->
+  <section class="section-sm flexpass-faq-section">
+    <div class="container">
+      <p class="label">Questions?</p>
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="flexpass-faq-list fade-in">
+        <details class="flexpass-faq-item">
+          <summary>Can I use all my vouchers on one show?</summary>
+          <p>Absolutely. You can use your vouchers however you like — see one show multiple times, bring a group to a single performance, or spread them across the season. It's completely up to you.</p>
+        </details>
+        <details class="flexpass-faq-item">
+          <summary>Do FlexPasses expire?</summary>
+          <p>FlexPasses are valid for the current season. Any unused vouchers at the end of the season do not carry over, so we encourage you to use them all — you deserve it.</p>
+        </details>
+        <details class="flexpass-faq-item">
+          <summary>Can I share my FlexPass with someone else?</summary>
+          <p>Yes! Vouchers are transferable. You can give a voucher to a friend or family member — just have them contact the box office to reserve their seat.</p>
+        </details>
+        <details class="flexpass-faq-item">
+          <summary>What if a show sells out?</summary>
+          <p>FlexPass holders with priority booking get early access, which helps. If a particular date sells out, we'll work with you to find an alternative performance. Exchanges are always free.</p>
+        </details>
+        <details class="flexpass-faq-item">
+          <summary>Can I upgrade my pass?</summary>
+          <p>Of course. If you start with a 3-Show FlexPass and want to upgrade to a 5-Show, just contact the box office. We'll apply your original purchase toward the upgrade.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── Bottom CTA ─────────────────────────────────────── -->
+  <section class="section flexpass-cta-section">
+    <div class="container">
+      <div class="flexpass-cta fade-in">
+        <h2>Ready to lock in your season?</h2>
+        <p>Join hundreds of FlexPass holders who see more theater for less — on their own terms.</p>
+        <a href="boxoffice.html" class="btn btn-primary flexpass-cta-btn">Get Your FlexPass</a>
+        <span class="flexpass-cta-phone">Or call <a href="tel:6128227063">612.822.7063</a></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer Photo Strip ───────────────────────────────── -->
+  <div class="footer-photo-strip">
+    <a href="boxoffice.html" class="footer-photo-card">
+      <div class="footer-photo-card-img" style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1538596281419-YX9HJC81HEERZ3EL8FPB/Jungle+Exterior.jpg?format=2500w');"></div>
+      <div class="footer-photo-card-content">
+        <h3>Box Office</h3>
+        <div class="footer-photo-card-cta"><span>Get Tickets</span><span>→</span></div>
+      </div>
+    </a>
+    <a href="season.html" class="footer-photo-card">
+      <div class="footer-photo-card-img" style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1764788916057-HW3V1YKI3IKL8F1DSCZC/DFO-Press-3.jpg');"></div>
+      <div class="footer-photo-card-content">
+        <h3>What's On Stage</h3>
+        <div class="footer-photo-card-cta"><span>See the Season</span><span>→</span></div>
+      </div>
+    </a>
+    <a href="donate.html" class="footer-photo-card">
+      <div class="footer-photo-card-img" style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1669154424169-F3VXWK389EZ58JSNKI6D/GK+Press+2.jpg?format=2500w');"></div>
+      <div class="footer-photo-card-content">
+        <h3>Support</h3>
+        <div class="footer-photo-card-cta"><span>Make a Gift</span><span>→</span></div>
+      </div>
+    </a>
+  </div>
+
+  <!-- ── Footer ──────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="font-size:1.1rem;">
+            <div class="nav-logo-mark">J</div>
+            Jungle Theater
+          </a>
+          <p>Bold live theater that connects and inspires. Located in the Lyn-Lake neighborhood of Minneapolis since 1991.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Twitter">tw</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Theater</h5>
+          <ul>
+            <li><a href="season.html">Current Season</a></li>
+            <li><a href="series.html">Series &amp; More</a></li>
+            <li><a href="boxoffice.html">Box Office</a></li>
+            <li><a href="flexpass.html">FlexPass</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Rent Our Space</h5>
+          <ul>
+            <li><a href="rent.html#main-stage">The Stage</a></li>
+            <li><a href="rent.html#studio">The Studio</a></li>
+            <li><a href="rent.html#lobby">The Lobby</a></li>
+            <li><a href="rent.html#inquiry">Make an Inquiry</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Visit</h5>
+          <ul>
+            <li><a href="visit.html">2951 Lyndale Ave S</a></li>
+            <li><a href="visit.html">Minneapolis, MN 55408</a></li>
+            <li><a href="visit.html">Plan Your Visit</a></li>
+            <li><a href="visit.html">Accessibility</a></li>
+            <li><a href="visit.html">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Jungle Theater. All rights reserved.</span>
+        <span>Non-profit 501(c)(3) · Minneapolis, MN</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=12"></script>
+</body>
+</html>

@@ -1,0 +1,589 @@
+/* ============================================================
+   JUNGLE THEATER — Season Page Styles
+   ============================================================ */
+
+/* ── Season Hero ─────────────────────────────────────────── */
+.season-hero {
+  background:
+    radial-gradient(circle at 75% 25%, rgba(152,148,196,0.1) 0%, transparent 50%),
+    radial-gradient(circle at 15% 65%, rgba(192,69,53,0.08) 0%, transparent 45%),
+    radial-gradient(circle at 50% 90%, rgba(152,148,196,0.05) 0%, transparent 40%),
+    var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+.season-hero h1 {
+  font-size: clamp(3rem, 8vw, 6.5rem);
+  line-height: 0.95;
+  margin: 16px 0 24px;
+}
+.season-hero-sub {
+  font-size: 1.2rem;
+  max-width: 560px;
+  line-height: 1.7;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+/* ── Now Playing — Featured Show ─────────────────────────── */
+.season-now-playing h2 {
+  margin: 12px 0 40px;
+}
+
+.season-featured {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.season-featured-img {
+  min-height: 480px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.season-featured-img::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent 70%, rgba(0,0,0,0.15) 100%);
+}
+
+.season-featured-details {
+  padding: 48px 44px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.season-featured-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1;
+  margin: 8px 0 16px;
+  text-transform: uppercase;
+}
+
+.season-featured-author {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  font-style: italic;
+  margin-bottom: 16px;
+}
+
+.season-date-badge {
+  display: inline-block;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  padding: 6px 16px;
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--text);
+}
+
+.season-featured-dates {
+  margin-bottom: 20px;
+}
+
+.season-featured-desc {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+.season-specialty {
+  margin-bottom: 28px;
+}
+.season-specialty-label {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-dim);
+  margin-bottom: 10px;
+}
+.season-specialty-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.season-tag {
+  display: inline-block;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  padding: 5px 14px;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  letter-spacing: 0.01em;
+}
+.season-tag-accent {
+  background: rgba(192,69,53,0.08);
+  border-color: rgba(192,69,53,0.2);
+  color: var(--accent);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+}
+
+.season-cta {
+  align-self: flex-start;
+}
+
+/* ── Coming Up ───────────────────────────────────────────── */
+.season-coming-up h2 {
+  margin: 12px 0 8px;
+}
+.season-section-desc {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  max-width: 540px;
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+
+.season-upcoming-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.season-upcoming-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+.season-upcoming-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.season-upcoming-img {
+  height: 220px;
+  overflow: hidden;
+}
+.season-upcoming-placeholder {
+  width: 100%;
+  height: 100%;
+  background:
+    radial-gradient(circle at 60% 40%, rgba(152,148,196,0.12) 0%, transparent 60%),
+    radial-gradient(circle at 30% 70%, rgba(192,69,53,0.06) 0%, transparent 50%),
+    var(--bg-elevated);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.season-upcoming-placeholder span {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--text-dim);
+}
+
+.season-upcoming-info {
+  padding: 28px 32px 32px;
+}
+.season-upcoming-info h3 {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  text-transform: uppercase;
+  line-height: 1.05;
+  margin: 12px 0 8px;
+}
+.season-upcoming-dates {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-dim);
+  letter-spacing: 0.03em;
+  margin-bottom: 12px;
+}
+.season-upcoming-desc {
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+.season-notify-btn {
+  font-size: 0.85rem;
+}
+
+/* ── Greenhouse Series ───────────────────────────────────── */
+.season-greenhouse-card {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 0;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.season-greenhouse-content {
+  padding: 48px 44px;
+}
+.season-greenhouse-content h2 {
+  margin: 12px 0 20px;
+}
+.season-greenhouse-desc {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+.season-greenhouse-detail {
+  font-size: 0.88rem;
+  color: var(--text-dim);
+  font-style: italic;
+  margin-bottom: 28px;
+}
+.season-greenhouse-visual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(152,148,196,0.08) 0%, transparent 70%),
+    var(--bg-elevated);
+  border-left: 1px solid var(--border);
+  text-align: center;
+}
+.season-greenhouse-icon {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+}
+.season-greenhouse-tagline {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  text-transform: uppercase;
+  line-height: 1.3;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+}
+
+/* ── Season at a Glance — Timeline ───────────────────────── */
+.season-glance h2 {
+  margin: 12px 0 40px;
+}
+
+.season-timeline {
+  overflow-x: auto;
+  padding-bottom: 8px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.season-timeline-track {
+  display: flex;
+  gap: 0;
+  min-width: max-content;
+  position: relative;
+}
+.season-timeline-track::before {
+  content: '';
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  height: 2px;
+  background: var(--border);
+}
+
+.season-timeline-item {
+  flex: 1;
+  min-width: 200px;
+  padding: 0 20px;
+  position: relative;
+}
+
+.season-timeline-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--bg-card);
+  border: 2px solid var(--border);
+  position: relative;
+  z-index: 1;
+  margin-bottom: 16px;
+  transition: border-color 0.25s ease, background 0.25s ease;
+}
+
+.season-timeline-active .season-timeline-dot {
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px rgba(192,69,53,0.15);
+}
+.season-timeline-ongoing .season-timeline-dot {
+  background: var(--lavender);
+  border-color: var(--lavender);
+}
+
+.season-timeline-content {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+.season-timeline-label {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.season-timeline-content h4 {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  text-transform: uppercase;
+  line-height: 1.15;
+  margin-bottom: 4px;
+}
+
+.season-timeline-content p {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.season-timeline-paya {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--lavender);
+  background: rgba(152,148,196,0.1);
+  border: 1px solid rgba(152,148,196,0.2);
+  border-radius: var(--radius);
+  padding: 3px 10px;
+}
+
+/* ── FlexPass CTA ────────────────────────────────────────── */
+.season-flexpass {
+  background:
+    radial-gradient(circle at 80% 50%, rgba(192,69,53,0.06) 0%, transparent 50%),
+    radial-gradient(circle at 20% 50%, rgba(152,148,196,0.06) 0%, transparent 50%),
+    var(--bg);
+}
+.season-flexpass-card {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 0;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.season-flexpass-content {
+  padding: 52px 48px;
+}
+.season-flexpass-content h2 {
+  margin: 12px 0 20px;
+}
+.season-flexpass-desc {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--text-muted);
+  margin-bottom: 28px;
+}
+.season-flexpass-perks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 24px;
+  margin-bottom: 32px;
+}
+.season-flexpass-perk {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+.season-flexpass-perk-icon {
+  color: var(--accent);
+  font-size: 0.7rem;
+}
+
+.season-flexpass-visual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(192,69,53,0.08) 0%, transparent 60%),
+    var(--bg-elevated);
+  border-left: 1px solid var(--border);
+  text-align: center;
+}
+.season-flexpass-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.season-flexpass-badge-top {
+  font-family: var(--font-display);
+  font-size: 3.2rem;
+  text-transform: uppercase;
+  line-height: 1;
+  color: var(--accent);
+}
+.season-flexpass-badge-bottom {
+  font-family: var(--font-display);
+  font-size: 3.2rem;
+  text-transform: uppercase;
+  line-height: 1;
+  color: var(--text);
+}
+.season-flexpass-tagline {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  font-style: italic;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* ── Buttons ─────────────────────────────────────────────── */
+.btn {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  padding: 12px 28px;
+  border-radius: var(--radius);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+.btn:hover {
+  transform: translateY(-1px);
+}
+.btn-primary {
+  background: var(--accent);
+  color: #fff;
+  border: 1px solid var(--accent);
+}
+.btn-primary:hover {
+  background: var(--accent-light);
+  border-color: var(--accent-light);
+}
+.btn-outline {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+.btn-outline:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* ── Fade-in Animation ───────────────────────────────────── */
+.fade-in {
+  opacity: 1;
+  transform: none;
+}
+.fade-in.visible {
+  animation: fadeInUp 0.45s ease;
+}
+@keyframes fadeInUp {
+  from {
+    opacity: 0.01;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ── Responsive ──────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .season-featured {
+    grid-template-columns: 1fr;
+  }
+  .season-featured-img {
+    min-height: 300px;
+  }
+  .season-featured-details {
+    padding: 32px 28px;
+  }
+  .season-upcoming-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .season-greenhouse-card {
+    grid-template-columns: 1fr;
+  }
+  .season-greenhouse-visual {
+    border-left: none;
+    border-top: 1px solid var(--border);
+    padding: 32px;
+  }
+  .season-flexpass-card {
+    grid-template-columns: 1fr;
+  }
+  .season-flexpass-visual {
+    border-left: none;
+    border-top: 1px solid var(--border);
+    padding: 36px;
+  }
+  .season-flexpass-perks {
+    grid-template-columns: 1fr;
+  }
+  .season-timeline-item {
+    min-width: 170px;
+  }
+}
+
+@media (max-width: 600px) {
+  .season-hero h1 {
+    font-size: clamp(2.4rem, 10vw, 3.5rem);
+  }
+  .season-featured-img {
+    min-height: 240px;
+  }
+  .season-featured-details {
+    padding: 24px 20px;
+  }
+  .season-featured-title {
+    font-size: 2rem;
+  }
+  .season-greenhouse-content {
+    padding: 28px 24px;
+  }
+  .season-flexpass-content {
+    padding: 28px 24px;
+  }
+  .season-upcoming-info {
+    padding: 20px 24px 28px;
+  }
+  .season-upcoming-img {
+    height: 180px;
+  }
+  .season-timeline-item {
+    min-width: 150px;
+    padding: 0 12px;
+  }
+  .season-timeline-content {
+    padding: 14px;
+  }
+}

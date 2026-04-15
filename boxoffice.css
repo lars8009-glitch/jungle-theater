@@ -1,0 +1,410 @@
+/* ============================================================
+   JUNGLE THEATER — Box Office Page Styles
+   ============================================================ */
+
+/* ── Fade-in ──────────────────────────────────────────────── */
+.fade-in {
+  opacity: 1;
+  transform: none;
+}
+.fade-in.visible {
+  animation: fadeInUp 0.45s ease;
+}
+@keyframes fadeInUp {
+  from { opacity: 0.01; transform: translateY(16px); }
+  to   { opacity: 1;    transform: none; }
+}
+
+/* ── Hero ─────────────────────────────────────────────────── */
+.boxoffice-hero {
+  background:
+    radial-gradient(circle at 70% 25%, rgba(192,69,53,0.10) 0%, transparent 50%),
+    radial-gradient(circle at 20% 75%, rgba(152,148,196,0.08) 0%, transparent 45%),
+    var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+.boxoffice-hero h1 {
+  font-size: clamp(3rem, 8vw, 6.5rem);
+  line-height: 0.95;
+  margin: 16px 0 24px;
+}
+.boxoffice-hero-sub {
+  font-size: 1.15rem;
+  max-width: 560px;
+  line-height: 1.75;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+/* ── Section Description ──────────────────────────────────── */
+.bo-section-desc {
+  font-size: 1rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  max-width: 560px;
+  margin-bottom: 40px;
+}
+
+/* ── Now On Sale — Show Grid ──────────────────────────────── */
+.bo-show-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.bo-show-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--bg-card);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.bo-show-card:hover {
+  border-color: var(--border-light);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+}
+.bo-show-img {
+  width: 100%;
+  height: 220px;
+  background-size: cover;
+  background-position: center;
+  border-bottom: 1px solid var(--border);
+}
+.bo-show-img-placeholder {
+  background: var(--bg-elevated);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.bo-show-img-placeholder span {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  letter-spacing: 0.06em;
+  color: var(--text-dim);
+  text-transform: uppercase;
+}
+.bo-show-body {
+  padding: 28px;
+}
+.bo-show-badge {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+.bo-badge-now {
+  background: var(--accent);
+  color: #fff;
+}
+.bo-badge-soon {
+  background: var(--bg-elevated);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+}
+.bo-show-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  color: var(--text);
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+.bo-show-dates {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+.bo-show-price {
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  margin-bottom: 20px;
+}
+.bo-show-btn {
+  width: 100%;
+  text-align: center;
+  justify-content: center;
+}
+
+/* ── Pricing Grid ─────────────────────────────────────────── */
+.bo-pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.bo-pricing-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px 24px;
+}
+.bo-pricing-card h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.bo-pricing-note {
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  margin-bottom: 14px;
+  margin-top: -8px;
+}
+.bo-price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+.bo-price-row:last-of-type {
+  border-bottom: none;
+}
+.bo-price-label {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+.bo-price-value {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text);
+  white-space: nowrap;
+}
+.bo-pricing-fine {
+  font-size: 0.78rem;
+  color: var(--text-dim);
+  line-height: 1.6;
+  margin-top: 14px;
+}
+.bo-pricing-fine a {
+  color: var(--accent);
+  text-decoration: none;
+}
+.bo-pricing-fine a:hover {
+  text-decoration: underline;
+}
+
+/* ── FlexPass Promo ───────────────────────────────────────── */
+.bo-flexpass-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  position: relative;
+  padding: 56px 48px;
+}
+.bo-flexpass-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 85% 30%, rgba(192,69,53,0.07) 0%, transparent 50%),
+    radial-gradient(circle at 10% 80%, rgba(152,148,196,0.06) 0%, transparent 45%);
+  pointer-events: none;
+}
+.bo-flexpass-body {
+  position: relative;
+  max-width: 640px;
+}
+.bo-flexpass-body h2 {
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  margin: 12px 0 16px;
+  line-height: 1.1;
+}
+.bo-flexpass-desc {
+  font-size: 1rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+.bo-flexpass-options {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 32px;
+}
+.bo-flexpass-option {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 22px;
+  flex: 1;
+  max-width: 260px;
+}
+.bo-flexpass-count {
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  color: var(--accent);
+  line-height: 1;
+}
+.bo-flexpass-text {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+.bo-flexpass-text strong {
+  color: var(--text);
+}
+
+/* ── Box Office Contact ───────────────────────────────────── */
+.bo-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.bo-contact-card {
+  background: var(--bg-card);
+  padding: 32px 24px;
+  border-right: 1px solid var(--border);
+}
+.bo-contact-card:last-child {
+  border-right: none;
+}
+.bo-contact-icon {
+  font-size: 1.5rem;
+  margin-bottom: 14px;
+  display: block;
+}
+.bo-contact-card h4 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+.bo-contact-card p {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+  margin: 0 0 10px;
+}
+.bo-contact-card p:last-child { margin-bottom: 0; }
+.bo-contact-card a {
+  color: var(--accent);
+  text-decoration: none;
+}
+.bo-contact-card a:hover {
+  text-decoration: underline;
+}
+.bo-contact-note {
+  font-size: 0.8rem !important;
+  color: var(--text-dim) !important;
+  line-height: 1.6 !important;
+  border-top: 1px solid var(--border);
+  padding-top: 10px;
+  margin-top: 4px !important;
+}
+
+/* ── FAQ Accordion ────────────────────────────────────────── */
+.bo-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  max-width: 760px;
+}
+.bo-faq-item {
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-card);
+}
+.bo-faq-item:last-child { border-bottom: none; }
+.bo-faq-item summary {
+  padding: 18px 24px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.15s;
+  user-select: none;
+}
+.bo-faq-item summary::-webkit-details-marker { display: none; }
+.bo-faq-item summary::after {
+  content: '+';
+  font-size: 1.1rem;
+  color: var(--text-dim);
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+  margin-left: 12px;
+}
+.bo-faq-item[open] summary::after {
+  transform: rotate(45deg);
+}
+.bo-faq-item summary:hover { background: var(--bg-elevated); }
+.bo-faq-item p {
+  padding: 0 24px 18px;
+  font-size: 0.875rem;
+  line-height: 1.75;
+  color: var(--text-muted);
+  margin: 0;
+}
+.bo-faq-item p a {
+  color: var(--accent);
+  text-decoration: none;
+}
+.bo-faq-item p a:hover { text-decoration: underline; }
+
+/* ── Responsive ───────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .bo-show-grid {
+    grid-template-columns: 1fr;
+  }
+  .bo-pricing-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .bo-contact-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .bo-contact-card {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+  .bo-contact-card:nth-child(odd) {
+    border-right: 1px solid var(--border);
+  }
+  .bo-contact-card:nth-last-child(-n+2) {
+    border-bottom: none;
+  }
+  .bo-flexpass-card {
+    padding: 40px 32px;
+  }
+  .bo-flexpass-options {
+    flex-direction: column;
+  }
+  .bo-flexpass-option {
+    max-width: none;
+  }
+}
+@media (max-width: 600px) {
+  .bo-pricing-grid {
+    grid-template-columns: 1fr;
+  }
+  .bo-contact-grid {
+    grid-template-columns: 1fr;
+  }
+  .bo-contact-card {
+    border-right: none !important;
+    border-bottom: 1px solid var(--border) !important;
+  }
+  .bo-contact-card:last-child {
+    border-bottom: none !important;
+  }
+  .bo-flexpass-card {
+    padding: 32px 20px;
+  }
+  .bo-faq-list {
+    max-width: 100%;
+  }
+}

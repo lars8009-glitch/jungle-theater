@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Rent Our Space — Jungle Theater</title>
+  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="rent.css?v=6" />
+</head>
+
+<body>
+
+
+  <!-- ── Navigation ─────────────────────────────────────── -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">
+      Jungle Theater
+    </a>
+    <ul class="nav-links">
+      <li><a href="season.html">Season</a></li>
+      <li><a href="series.html">Series &amp; More</a></li>
+      <li><a href="boxoffice.html">Box Office</a></li>
+      <li><a href="visit.html">Plan Your Visit</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="donate.html">Support</a></li>
+      <li><a href="news.html">News &amp; Blog</a></li>
+      <li class="nav-cta nav-cta-current"><a href="rent.html">Rent Our Space</a></li>
+    </ul>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
+      <span class="theme-toggle-icon"></span>
+      <span class="theme-toggle-label">Light</span>
+    </button>
+    <div class="nav-hamburger" role="button" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+  <div class="nav-mobile">
+    <a href="season.html">Season</a>
+    <a href="series.html">Series &amp; More</a>
+    <a href="boxoffice.html">Box Office</a>
+    <a href="visit.html">Plan Your Visit</a>
+    <a href="about.html">About</a>
+    <a href="donate.html">Support</a>
+    <a href="news.html">News &amp; Blog</a>
+    <a href="rent.html" class="nav-mobile-cta">Rent Our Space</a>
+    <button class="theme-toggle nav-mobile-theme" id="themeToggleMobile" aria-label="Toggle light/dark mode">
+      <span class="theme-toggle-icon"></span>
+      <span class="theme-toggle-label">Light</span>
+    </button>
+  </div>
+
+  <!-- ── Page Hero ──────────────────────────────────────── -->
+  <section class="page-hero rent-hero" style="position:relative;overflow:hidden;">
+    <div
+      style="position:absolute;inset:0;background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1669154424169-F3VXWK389EZ58JSNKI6D/GK+Press+2.jpg?format=2500w');background-size:cover;background-position:center 20%;opacity:0.30;z-index:0;">
+    </div>
+    <div
+      style="position:absolute;inset:0;background:linear-gradient(to right, rgba(15,12,10,0.88) 0%, rgba(15,12,10,0.65) 55%, rgba(15,12,10,0.30) 100%);z-index:1;">
+    </div>
+    <div class="container" style="position:relative;z-index:2;">
+      <p class="label">2951 Lyndale Ave S · Minneapolis</p>
+      <h1>Your Vision.<br>Our Stage.</h1>
+      <p>Three distinct spaces — a professional main stage, an intimate studio, and a welcoming lobby — available for
+        your event, class, recording, or performance.</p>
+      <div style="display:flex; gap:14px; margin-top:36px; flex-wrap:wrap;">
+        <a href="#spaces" class="btn btn-outline">Explore Spaces</a>
+        <a href="#inquiry" class="btn btn-primary" data-prefill-space="">Make an Inquiry</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Quick-Jump Space Tabs ──────────────────────────── -->
+  <div class="space-nav-bar" id="spaces">
+    <div class="container">
+      <div class="space-tabs">
+        <button class="space-tab active" data-target="panel-main-stage">
+          <span class="space-tab-label">Main Stage</span>
+          <span class="space-tab-sub">~150 seats</span>
+        </button>
+        <button class="space-tab" data-target="panel-studio">
+          <span class="space-tab-label">The Studio</span>
+          <span class="space-tab-sub">30–40 people</span>
+        </button>
+        <button class="space-tab" data-target="panel-lobby">
+          <span class="space-tab-label">Lobby &amp; Bar</span>
+          <span class="space-tab-sub">Standing reception</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── MAIN STAGE Panel ────────────────────────────────── -->
+  <div class="space-panel active" id="panel-main-stage">
+
+    <section class="space-overview" id="main-stage">
+      <div class="container">
+        <div class="space-overview-layout">
+          <div class="space-overview-text fade-in">
+            <p class="label">Space 01</p>
+            <h2>The Main Stage</h2>
+            <p class="space-desc">A full professional theatrical stage with a fixed thrust configuration, ~150-seat
+              house, and a complete production package including theatrical lighting, sound reinforcement, and backstage
+              facilities. The Jungle's main stage brings legitimacy and atmosphere to any event.</p>
+            <div class="space-specs">
+              <div class="spec-item">
+                <span class="spec-label">Capacity</span>
+                <span class="spec-value">~150 seats</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Stage Type</span>
+                <span class="spec-value">Fixed Thrust</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Lighting</span>
+                <span class="spec-value">Full theatrical rig</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Sound</span>
+                <span class="spec-value">PA + monitor system</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Dressing Rooms</span>
+                <span class="spec-value">Included</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Green Room</span>
+                <span class="spec-value">Included</span>
+              </div>
+            </div>
+            <!-- Pricing -->
+            <div class="pricing-block" style="margin-top:32px;">
+              <div class="pricing-block-header">
+                <span class="pricing-title">Rates</span>
+                <span class="nonprofit-badge">Nonprofit rates available</span>
+              </div>
+              <div class="pricing-rows">
+                <div class="pricing-row">
+                  <span class="pricing-type">Rehearsal<small>Hourly, tech not included</small></span>
+                  <span class="pricing-rate">$75<span class="per">/hr</span></span>
+                </div>
+                <div class="pricing-row">
+                  <span class="pricing-type">Performance / Half-Day<small>Up to 5 hrs, PA + lighting
+                      included</small></span>
+                  <span class="pricing-rate">$600</span>
+                </div>
+                <div class="pricing-row">
+                  <span class="pricing-type">Performance / Full Day<small>Up to 10 hrs, full production
+                      package</small></span>
+                  <span class="pricing-rate">$1,000</span>
+                </div>
+                <div class="pricing-row">
+                  <span class="pricing-type">Full Venue Buyout<small>Stage + Lobby + Bar</small></span>
+                  <span class="pricing-rate pricing-contact">Inquire →</span>
+                </div>
+              </div>
+              <p class="pricing-note">Nonprofit &amp; fiscally-sponsored organizations receive reduced rates. <a
+                  href="#inquiry">Contact us</a> to learn more.</p>
+            </div>
+            <!-- Downloads -->
+            <div class="specs-downloads">
+              <a href="#" class="specs-link">↓ Tech Rider PDF</a>
+              <a href="#" class="specs-link">↓ Stage Floor Plan</a>
+            </div>
+            <a href="#inquiry" class="btn btn-primary" style="margin-top:20px;" data-prefill-space="Main Stage">Inquire About the Stage</a>
+          </div>
+          <div class="space-overview-visual fade-in">
+            <div class="space-visual-box space-visual-photo"
+              style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/df2bcfd0-3f04-46d8-bbae-e38e813155c3/230501+JungleGala+137+%281%29.jpg?format=2500w');">
+              <div class="space-visual-label">Main Stage</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section class="section-sm activities-section">
+      <div class="container">
+        <div class="activities-header fade-in">
+          <p class="label">Main Stage — What's Possible</p>
+          <h2>Built for Performance</h2>
+          <p>From professional comedy showcases to community celebrations, the main stage is equipped for it all.</p>
+        </div>
+        <div class="activities-grid">
+
+          <div class="activity-card fade-in" data-space="Main Stage" data-event="Stand-Up Comedy Show">
+            <h3>Stand-Up Comedy Shows</h3>
+            <p>A proper stage, real seats, and professional lighting — the setup that makes comedians and audiences feel
+              the energy. Ideal for showcases, touring acts, and local headliners. Full theatrical rig and house PA
+              included.</p>
+            <div class="activity-meta">
+              <span class="activity-space">Main Stage · Full rig, house PA, ~150 seats</span>
+              <span class="activity-capacity">Up to 150</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+          <div class="activity-card fade-in" data-space="Main Stage" data-event="Open Mic Night">
+            <h3>Open Mic Nights</h3>
+            <p>Comedy, music, spoken word, poetry — a curated open mic on a real stage changes the energy entirely. Use
+              the Jungle's PA and lights. We can help configure the stage for rotating performers with a quick
+              changeover setup.</p>
+            <div class="activity-meta">
+              <span class="activity-space">Main Stage · PA, lighting, thrust configuration</span>
+              <span class="activity-capacity">Up to 150</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+          <div class="activity-card fade-in" data-space="Main Stage" data-event="Live Music Performance">
+            <h3>Live Music Performances</h3>
+            <p>Full PA system, monitor mixes, and a room with genuine acoustic character. Great for bands,
+              singer-songwriters, and album release shows. Load-in access and sound check time available with booking.
+            </p>
+            <div class="activity-meta">
+              <span class="activity-space">Main Stage · Full PA, monitor mixes, load-in access</span>
+              <span class="activity-capacity">Up to 150</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+          <div class="activity-card fade-in" data-space="Main Stage" data-event="Film Screening">
+            <h3>Film Screenings</h3>
+            <p>Screen your film, documentary, or curated program in a proper house with tiered seating. Includes
+              projection setup, house sound, and Q&amp;A microphone configuration. A real cinema experience without
+              renting a cinema.</p>
+            <div class="activity-meta">
+              <span class="activity-space">Main Stage · Projection, tiered seating, Q&amp;A mic setup</span>
+              <span class="activity-capacity">Up to 150</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+          <div class="activity-card fade-in" data-space="Main Stage" data-event="Spoken Word / Poetry Slam">
+            <h3>Spoken Word &amp; Poetry Slams</h3>
+            <p>The Jungle's intimate thrust stage creates an electric connection between performer and audience —
+              they're on three sides. Perfect for literary events, spoken word showcases, and storytelling competitions.
+            </p>
+            <div class="activity-meta">
+              <span class="activity-space">Main Stage · Thrust stage, intimate 3-sided house</span>
+              <span class="activity-capacity">Up to 150</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+          <div class="activity-card fade-in" data-space="Main Stage" data-event="Karaoke Night">
+            <h3>Karaoke Nights</h3>
+            <p>Take karaoke off the bar TV and onto a real stage. Theatrical lighting, a proper sound system, and a
+              tiered house audience. Your karaoke night becomes an event people actually get dressed up for.</p>
+            <div class="activity-meta">
+              <span class="activity-space">Main Stage · Stage lighting, PA, tiered seating</span>
+              <span class="activity-capacity">Up to 150</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+          <div class="activity-card fade-in" data-space="Main Stage" data-event="Dance Recital / Showcase">
+            <h3>Dance Recitals &amp; Showcases</h3>
+            <p>A professional stage with wings for entrances and exits, full lighting rig, and a seated house —
+              everything a dance company needs for end-of-session showcases and annual performances.</p>
+            <div class="activity-meta">
+              <span class="activity-space">Main Stage · Stage wings, full lighting, ~150 seats</span>
+              <span class="activity-capacity">Up to 150</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+          <div class="activity-card fade-in" data-space="Main Stage" data-event="School Group Performance">
+            <h3>School Group Performances</h3>
+            <p>Bring your school group into a real professional theater. Educational residencies, field trip
+              performances, and student showcases — on a stage that takes their work seriously. Backstage access and
+              tech support available.</p>
+            <div class="activity-meta">
+              <span class="activity-space">Main Stage · Full stage, backstage access, tech support</span>
+              <span class="activity-capacity">Up to 150</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+          <div class="activity-card fade-in" data-space="Main Stage" data-event="Indie Theater Rehearsal / Performance">
+            <h3>Indie Theater Rehearsals &amp; Performances</h3>
+            <p>Hourly and weekly rehearsal rentals on the full thrust stage with lighting and sound available. Run your
+              tech, do your dress, perform your run — all in one professional space with optional production package
+              add-ons.</p>
+            <div class="activity-meta">
+              <span class="activity-space">Main Stage · Full production setup, hourly or weekly</span>
+              <span class="activity-capacity">Up to 150</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+          <div class="activity-card fade-in" data-space="Multiple / Full Venue" data-event="Private Event (Full Venue)">
+            <h3>Private Events (Full Venue)</h3>
+            <p>Combine the main stage, lobby, and bar for weddings, milestone events, fundraiser galas, and private
+              receptions. Guests move between the theatrical house and the warm lobby bar — a venue with genuine
+              character.</p>
+            <div class="activity-meta">
+              <span class="activity-space">Main Stage + Lobby + Bar · Full buyout</span>
+              <span class="activity-capacity">150+</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ── STUDIO Panel ────────────────────────────────────── -->
+  <div class="space-panel" id="panel-studio">
+
+    <section class="space-overview" id="studio">
+      <div class="container">
+        <div class="space-overview-layout">
+          <div class="space-overview-text fade-in">
+            <p class="label">Space 02</p>
+            <h2>The Studio</h2>
+            <p class="space-desc">An intimate, flexible rehearsal and workshop room — acoustically warm and well-suited
+              for small groups. No theatrical bells and whistles, just a clean, focused space that gets out of the way
+              and lets your work happen. Perfect for classes, recordings, and sessions where you don't need a full
+              house.</p>
+            <div class="space-specs">
+              <div class="spec-item">
+                <span class="spec-label">Capacity</span>
+                <span class="spec-value">30–40 people</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Configuration</span>
+                <span class="spec-value">Flexible / Open floor</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Acoustics</span>
+                <span class="spec-value">Treated for voice/music</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Audio</span>
+                <span class="spec-value">Basic PA available</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Mirrors</span>
+                <span class="spec-value">Wall-mounted</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Booking</span>
+                <span class="spec-value">Hourly / Daily</span>
+              </div>
+            </div>
+            <!-- Pricing -->
+            <div class="pricing-block" style="margin-top:32px;">
+              <div class="pricing-block-header">
+                <span class="pricing-title">Rates</span>
+                <span class="nonprofit-badge">Nonprofit rates available</span>
+              </div>
+              <div class="pricing-rows">
+                <div class="pricing-row">
+                  <span class="pricing-type">Rehearsal<small>Hourly, mirrors + PA included</small></span>
+                  <span class="pricing-rate">$30<span class="per">/hr</span></span>
+                </div>
+                <div class="pricing-row">
+                  <span class="pricing-type">Class / Workshop<small>Ongoing or one-time, up to 30 people</small></span>
+                  <span class="pricing-rate">$45<span class="per">/hr</span></span>
+                </div>
+                <div class="pricing-row">
+                  <span class="pricing-type">Half-Day Block<small>4 hrs — ideal for workshops &amp;
+                      intensives</small></span>
+                  <span class="pricing-rate">$150</span>
+                </div>
+                <div class="pricing-row">
+                  <span class="pricing-type">Full Day<small>8 hrs — recording sessions, multi-class days</small></span>
+                  <span class="pricing-rate">$250</span>
+                </div>
+              </div>
+              <p class="pricing-note">Reduced rates for nonprofits, teaching artists, and Jungle-affiliated companies.
+                <a href="#inquiry">Reach out</a> to discuss your project.</p>
+            </div>
+            <!-- Downloads -->
+            <div class="specs-downloads">
+              <a href="#" class="specs-link">↓ Studio Specs PDF</a>
+              <a href="#" class="specs-link">↓ Room Floor Plan</a>
+              <a href="#" class="specs-link">↓ Rental Policies</a>
+            </div>
+            <a href="#inquiry" class="btn btn-primary" style="margin-top:20px;" data-prefill-space="The Studio">Inquire About the Studio</a>
+          </div>
+          <div class="space-overview-visual fade-in">
+            <div class="space-visual-box space-visual-studio-bg">
+              <div class="space-visual-glow"></div>
+              <div class="space-visual-label" style="position:relative;z-index:1;">The Studio</div>
+              <span class="space-visual-wordmark">STUDIO</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section class="section-sm activities-section">
+      <div class="container">
+        <div class="activities-header fade-in">
+          <p class="label">The Studio — What's Possible</p>
+          <h2>Intimate by Design</h2>
+          <p>The studio is calibrated for focus. Small groups, close work, quality audio — no stage required.</p>
+        </div>
+        <div class="activities-grid">
+
+          <div class="activity-card fade-in" data-space="The Studio" data-event="Podcast Recording">
+            <h3>Podcast Recording</h3>
+            <p>The Studio's treated walls and quiet location create a natural recording environment. Set up in the
+              acoustic corner with up to 4 mics for a multi-guest episode, or solo for a clean solo recording. Bring
+              your own gear or ask about our basic setup.</p>
+            <div class="activity-meta">
+              <span class="activity-space">Studio Room · Acoustic recording corner</span>
+              <span class="activity-capacity">1–4 guests</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+          <div class="activity-card fade-in" data-space="The Studio" data-event="Youth Theater Classes">
+            <h3>Youth Theater Classes</h3>
+            <p>Jungle-taught classes for ages 5–18, or rent the open floor for your own youth program. The cleared
+              studio floor gives kids room to move, and the mirror wall lets them watch themselves work. Storytelling,
+              character development, scene work.</p>
+            <div class="activity-meta">
+              <span class="activity-space">Studio Room · Open floor, mirror wall</span>
+              <span class="activity-capacity">Up to 30 students</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+          <div class="activity-card fade-in" data-space="Multiple / Full Venue" data-event="Summer Theater Camp">
+            <h3>Summer Theater Camps</h3>
+            <p>Week-long day camps that live across both spaces — daily workshop sessions in the Studio, culminating in
+              a showcase performance on the Main Stage. Run by the Jungle or by your organization renting both rooms as
+              a package.</p>
+            <div class="activity-meta">
+              <span class="activity-space">Studio (workshops) + Main Stage (showcase)</span>
+              <span class="activity-capacity">Ages 6–16</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+          <div class="activity-card fade-in" data-space="The Studio" data-event="Adult Acting & Scene Study">
+            <h3>Adult Acting &amp; Scene Study</h3>
+            <p>Jungle artists lead ongoing weekly classes in the open floor configuration — scene study, audition prep,
+              character work, all levels. Or rent the room cleared for your own instruction series. Mirror wall
+              included.</p>
+            <div class="activity-meta">
+              <span class="activity-space">Studio Room · Open floor, mirror wall</span>
+              <span class="activity-capacity">Up to 20 students</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+          <div class="activity-card fade-in" data-space="The Studio" data-event="Playwriting Workshop">
+            <h3>Playwriting Workshops</h3>
+            <p>Tables arranged in a circle or seminar layout make the Studio ideal for readings, development sessions,
+              and dramaturgical feedback groups. Available for ongoing weekly series or one-time workshops. Seats up to
+              20 comfortably at tables.</p>
+            <div class="activity-meta">
+              <span class="activity-space">Studio Room · Table circle configuration</span>
+              <span class="activity-capacity">Up to 20 people</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+          <div class="activity-card fade-in" data-space="The Studio" data-event="Adult Improv Workshop">
+            <h3>Adult Improv Workshops</h3>
+            <p>Furniture cleared, mirror wall active, open floor ready. The Studio is a natural improv room — whether
+              you're running a recurring class or a one-day intensive. Bring your ensemble or build one here from
+              scratch.</p>
+            <div class="activity-meta">
+              <span class="activity-space">Studio Room · Cleared open floor, mirror wall</span>
+              <span class="activity-capacity">Up to 30 people</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+          <div class="activity-card fade-in" data-space="The Studio" data-event="Public Speaking Coaching">
+            <h3>Public Speaking &amp; Presentation Coaching</h3>
+            <p>Chairs set in audience rows, one person at the front. The Studio gives coaches and clients a private,
+              realistic speaking environment — enough room to practice presence without a full stage. Ideal for
+              executive coaching and workshop facilitation training.</p>
+            <div class="activity-meta">
+              <span class="activity-space">Studio Room · Audience rows setup</span>
+              <span class="activity-capacity">Up to 15 people</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+          <div class="activity-card fade-in" data-space="Multiple / Full Venue" data-event="Kids Birthday Party">
+            <h3>Kids' Birthday Parties</h3>
+            <p>Theater activities and games in the Studio, then a guided walk backstage and optional time on the Main
+              Stage to take their bow. Custom party packages available for ages 5–14. The kind of birthday they'll talk
+              about for years.</p>
+            <div class="activity-meta">
+              <span class="activity-space">Studio (party) + Main Stage (optional)</span>
+              <span class="activity-capacity">Ages 5–14</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+          <div class="activity-card fade-in" data-space="The Studio" data-event="Rehearsal Space Rental">
+            <h3>Rehearsal Space for Indie Companies</h3>
+            <p>Hourly or weekly rental of the bare Studio floor — mirrors, basic PA, clean space. No frills, no
+              distraction. Just a professional room inside a working theater, available when the Jungle's own rehearsals
+              aren't running.</p>
+            <div class="activity-meta">
+              <span class="activity-space">Studio Room · Bare floor, PA, mirrors</span>
+              <span class="activity-capacity">Up to 30 people</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ── LOBBY Panel ─────────────────────────────────────── -->
+  <div class="space-panel" id="panel-lobby">
+
+    <section class="space-overview" id="lobby">
+      <div class="container">
+        <div class="space-overview-layout">
+          <div class="space-overview-text fade-in">
+            <p class="label">Space 03</p>
+            <h2>The Lobby &amp; Bar</h2>
+            <p class="space-desc">The Jungle's lobby is a neighborhood gathering place — warm lighting, a working bar,
+              and the unmistakable atmosphere of a theater that has hosted thousands of memorable nights. Available for
+              private receptions, launch events, and intimate gatherings, with full bar service options.</p>
+            <div class="space-specs">
+              <div class="spec-item">
+                <span class="spec-label">Style</span>
+                <span class="spec-value">Standing reception</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Bar</span>
+                <span class="spec-value">Full service available</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Atmosphere</span>
+                <span class="spec-value">Warm / theatrical</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Combinable</span>
+                <span class="spec-value">With main stage</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">AV</span>
+                <span class="spec-value">Screen + audio available</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Booking</span>
+                <span class="spec-value">Evening / Event</span>
+              </div>
+            </div>
+            <!-- Pricing -->
+            <div class="pricing-block" style="margin-top:32px;">
+              <div class="pricing-block-header">
+                <span class="pricing-title">Rates</span>
+                <span class="nonprofit-badge">Community rates available</span>
+              </div>
+              <div class="pricing-rows">
+                <div class="pricing-row">
+                  <span class="pricing-type">Evening Reception<small>3 hrs, bar setup included</small></span>
+                  <span class="pricing-rate">$500</span>
+                </div>
+                <div class="pricing-row">
+                  <span class="pricing-type">Full Evening<small>5 hrs, full bar service + staff</small></span>
+                  <span class="pricing-rate">$800</span>
+                </div>
+                <div class="pricing-row">
+                  <span class="pricing-type">Bar Tab / Packages<small>Consumption or flat-rate bar
+                      options</small></span>
+                  <span class="pricing-rate pricing-contact">Inquire →</span>
+                </div>
+                <div class="pricing-row">
+                  <span class="pricing-type">Lobby + Main Stage<small>Full venue combination</small></span>
+                  <span class="pricing-rate pricing-contact">Inquire →</span>
+                </div>
+              </div>
+              <p class="pricing-note">Arts organizations and neighborhood groups are welcome — ask about our community
+                rates. <a href="#inquiry">Get in touch.</a></p>
+            </div>
+            <!-- Downloads -->
+            <div class="specs-downloads">
+              <a href="#" class="specs-link">↓ Lobby Specs PDF</a>
+              <a href="#" class="specs-link">↓ Bar Menu &amp; Packages</a>
+            </div>
+            <a href="#inquiry" class="btn btn-primary" style="margin-top:20px;"
+              data-prefill-space="Lobby &amp; Bar">Inquire About the Lobby</a>
+          </div>
+          <div class="space-overview-visual fade-in">
+            <div class="space-visual-box space-visual-lobby-bg">
+              <div class="space-visual-glow"></div>
+              <div class="space-visual-label" style="position:relative;z-index:1;">Lobby &amp; Bar</div>
+              <span class="space-visual-wordmark">LOBBY</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section class="section-sm activities-section">
+      <div class="container">
+        <div class="activities-header fade-in">
+          <p class="label">Lobby &amp; Bar — What's Possible</p>
+          <h2>The Gathering Space</h2>
+          <p>A venue with history and warmth. Perfect for moments that deserve more than a generic event space.</p>
+        </div>
+        <div class="activities-grid activities-grid-2">
+
+          <div class="activity-card fade-in" data-space="Lobby &amp; Bar"
+            data-event="Private Reception / Cocktail Party">
+            <h3>Private Receptions &amp; Cocktail Parties</h3>
+            <p>Host your celebration in a space that has a story. Full bar service, flexible standing layout, and the
+              charm of the Jungle's neighborhood lobby. Bar staff and setup included with full-service booking.</p>
+            <div class="activity-meta">
+              <span class="activity-space">Lobby &amp; Bar · Standing layout, full bar service</span>
+              <span class="activity-capacity">Standing reception</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+          <div class="activity-card fade-in" data-space="Lobby &amp; Bar" data-event="Product / Event Launch Party">
+            <h3>Product &amp; Event Launch Parties</h3>
+            <p>A launch deserves a space with presence. The Jungle lobby offers AV screen capability, a working bar, and
+              a room that signals you take your work seriously — without a corporate events venue price tag.</p>
+            <div class="activity-meta">
+              <span class="activity-space">Lobby &amp; Bar · AV screen, bar, standing or seated</span>
+              <span class="activity-capacity">Standing reception</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+          <div class="activity-card fade-in" data-space="Multiple / Full Venue" data-event="Milestone Celebration">
+            <h3>Milestone Celebrations</h3>
+            <p>Birthdays, anniversaries, graduations — celebrate somewhere with real atmosphere. Start in the lobby bar,
+              then open the house for a seated moment on the main stage. Lobby-only or full venue combinations
+              available.</p>
+            <div class="activity-meta">
+              <span class="activity-space">Lobby + Bar · or add Main Stage for larger groups</span>
+              <span class="activity-capacity">Flexible</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+          <div class="activity-card fade-in" data-space="Lobby &amp; Bar" data-event="Community / Networking Event">
+            <h3>Community &amp; Networking Events</h3>
+            <p>Arts organizations, local businesses, and neighborhood groups are welcome to host in the Jungle. The
+              lobby bar can be set as a casual standing mixer or arranged for a more structured gathering with seating.
+            </p>
+            <div class="activity-meta">
+              <span class="activity-space">Lobby &amp; Bar · Standing mixer or arranged seating</span>
+              <span class="activity-capacity">Standing reception</span>
+            </div>
+            <div class="activity-book">Book This →</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ── How It Works ────────────────────────────────────── -->
+  <section class="section-sm how-it-works">
+    <div class="container">
+      <div style="text-align:center; max-width:520px; margin:0 auto 56px;">
+        <p class="label">Process</p>
+        <h2>How Renting Works</h2>
+        <p>Simple, straightforward, and personal. We'll work with you to make sure the space fits your event.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step fade-in">
+          <div class="step-number">01</div>
+          <h3>Submit an Inquiry</h3>
+          <p>Tell us about your event — space needed, date, expected attendance, and any special requirements. Use the
+            form below or reach us directly.</p>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step fade-in">
+          <div class="step-number">02</div>
+          <h3>We'll Reach Out</h3>
+          <p>A member of our team will follow up within 2 business days to discuss availability, walk you through the
+            space, and answer questions.</p>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step fade-in">
+          <div class="step-number">03</div>
+          <h3>Confirm &amp; Create</h3>
+          <p>Once details are set, we handle the logistics. You focus on making the event great — we'll make sure the
+            space supports you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── Inquiry Form ────────────────────────────────────── -->
+  <section class="section inquiry-section" id="inquiry">
+    <div class="container">
+      <div class="inquiry-layout">
+
+        <div class="inquiry-text fade-in">
+          <p class="label">Get in Touch</p>
+          <h2>Make an Inquiry</h2>
+          <p>Ready to explore renting? Fill out the form and we'll be in touch within two business days.</p>
+          <div class="inquiry-contact">
+            <div class="contact-item">
+              <div>
+                <strong>Address</strong>
+                <span>2951 Lyndale Ave S, Minneapolis, MN 55408</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div>
+                <strong>Email</strong>
+                <a class="email-link" data-user="rentals" data-domain="jungletheater.org"></a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div>
+                <strong>Phone</strong>
+                <span>612.822.7063</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="inquiry-form fade-in">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" placeholder="Jane" />
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" placeholder="Smith" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="jane@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone (optional)</label>
+              <input type="tel" id="phone" placeholder="612-555-0100" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="space">Space of Interest</label>
+            <select id="space">
+              <option value="">Select a space…</option>
+              <option>Main Stage</option>
+              <option>The Studio</option>
+              <option>Lobby &amp; Bar</option>
+              <option>Multiple / Full Venue</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="event-type">Event Type</label>
+              <select id="event-type">
+                <option value="">Select an event type…</option>
+                <optgroup label="Main Stage">
+                  <option>Stand-Up Comedy Show</option>
+                  <option>Open Mic Night</option>
+                  <option>Live Music Performance</option>
+                  <option>Film Screening</option>
+                  <option>Spoken Word / Poetry Slam</option>
+                  <option>Karaoke Night</option>
+                  <option>Dance Recital / Showcase</option>
+                  <option>School Group Performance</option>
+                  <option>Indie Theater Rehearsal / Performance</option>
+                </optgroup>
+                <optgroup label="Studio">
+                  <option>Podcast Recording</option>
+                  <option>Youth Theater Classes</option>
+                  <option>Adult Acting &amp; Scene Study</option>
+                  <option>Playwriting Workshop</option>
+                  <option>Adult Improv Workshop</option>
+                  <option>Public Speaking Coaching</option>
+                  <option>Rehearsal Space Rental</option>
+                </optgroup>
+                <optgroup label="Lobby &amp; Bar">
+                  <option>Private Reception / Cocktail Party</option>
+                  <option>Product / Event Launch Party</option>
+                  <option>Community / Networking Event</option>
+                </optgroup>
+                <optgroup label="Multi-Space">
+                  <option>Kids Birthday Party</option>
+                  <option>Summer Theater Camp</option>
+                  <option>Milestone Celebration</option>
+                  <option>Private Event (Full Venue)</option>
+                </optgroup>
+                <option value="other">Other (describe below)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="date">Preferred Date</label>
+              <input type="date" id="date" />
+            </div>
+          </div>
+          <div class="form-group" id="event-type-other-group" style="display:none;">
+            <label for="event-type-other">Describe Your Event</label>
+            <input type="text" id="event-type-other" placeholder="Tell us what kind of event you're planning…" />
+          </div>
+          <div class="form-row" id="time-group" style="display:none;">
+            <div class="form-group">
+              <label for="time-start">Start Time</label>
+              <input type="time" id="time-start" />
+            </div>
+            <div class="form-group">
+              <label for="time-end">End Time</label>
+              <input type="time" id="time-end" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="guests">Expected Attendance</label>
+            <select id="guests">
+              <option value="">Select a range…</option>
+              <option>1–10 people</option>
+              <option>11–30 people</option>
+              <option>31–75 people</option>
+              <option>76–150 people</option>
+              <option>150+ (full venue)</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="budget">Approximate Budget</label>
+              <select id="budget">
+                <option value="">Select a range…</option>
+                <option>Under $200</option>
+                <option>$200–$500</option>
+                <option>$500–$1,000</option>
+                <option>$1,000–$2,500</option>
+                <option>$2,500+</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="org">Organization / Company (optional)</label>
+              <input type="text" id="org" placeholder="e.g. Minneapolis Dance Collective" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Tell us about your event</label>
+            <textarea id="message" rows="4"
+              placeholder="What are you planning? Any special requirements, questions, or details that would help us prepare?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center; padding:16px;">Send
+            Inquiry</button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer Photo Strip ───────────────────────────────── -->
+  <div class="footer-photo-strip">
+    <a href="boxoffice.html" class="footer-photo-card">
+      <div class="footer-photo-card-img" style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1538596281419-YX9HJC81HEERZ3EL8FPB/Jungle+Exterior.jpg?format=2500w');"></div>
+      <div class="footer-photo-card-content">
+        <h3>Box Office</h3>
+        <div class="footer-photo-card-cta"><span>Get Tickets</span><span>→</span></div>
+      </div>
+    </a>
+    <a href="season.html" class="footer-photo-card">
+      <div class="footer-photo-card-img" style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1764788916057-HW3V1YKI3IKL8F1DSCZC/DFO-Press-3.jpg');"></div>
+      <div class="footer-photo-card-content">
+        <h3>What's On Stage</h3>
+        <div class="footer-photo-card-cta"><span>See the Season</span><span>→</span></div>
+      </div>
+    </a>
+    <a href="donate.html" class="footer-photo-card">
+      <div class="footer-photo-card-img" style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1669154424169-F3VXWK389EZ58JSNKI6D/GK+Press+2.jpg?format=2500w');"></div>
+      <div class="footer-photo-card-content">
+        <h3>Support the Jungle</h3>
+        <div class="footer-photo-card-cta"><span>Donate Today</span><span>→</span></div>
+      </div>
+    </a>
+  </div>
+
+  <!-- ── Footer ──────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="font-size:1.1rem;">
+            <div class="nav-logo-mark">J</div>
+            Jungle Theater
+          </a>
+          <p>Bold live theater that connects and inspires. Located in the Lyn-Lake neighborhood of Minneapolis since
+            1991.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Twitter">tw</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Theater</h5>
+          <ul>
+            <li><a href="season.html">Current Season</a></li>
+            <li><a href="series.html">Series &amp; More</a></li>
+            <li><a href="boxoffice.html">Box Office</a></li>
+            <li><a href="flexpass.html">FlexPass</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Rent Our Space</h5>
+          <ul>
+            <li><a href="#main-stage">The Stage</a></li>
+            <li><a href="#studio">The Studio</a></li>
+            <li><a href="#lobby">The Lobby</a></li>
+            <li><a href="#inquiry">Make an Inquiry</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Visit</h5>
+          <ul>
+            <li><a href="visit.html">2951 Lyndale Ave S</a></li>
+            <li><a href="visit.html">Minneapolis, MN 55408</a></li>
+            <li><a href="visit.html">Plan Your Visit</a></li>
+            <li><a href="visit.html">Accessibility</a></li>
+            <li><a href="visit.html">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Jungle Theater. All rights reserved.</span>
+        <span>Non-profit 501(c)(3) · Minneapolis, MN</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=12"></script>
+</body>
+
+</html>

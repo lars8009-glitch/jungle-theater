@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Jungle Theater — Bold Live Theater in Minneapolis</title>
+  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="home.css?v=4" />
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+</head>
+<body>
+
+
+  <!-- ── Navigation ─────────────────────────────────────── -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">
+      Jungle Theater
+    </a>
+    <ul class="nav-links">
+      <li><a href="season.html">Season</a></li>
+      <li><a href="series.html">Series &amp; More</a></li>
+      <li><a href="boxoffice.html">Box Office</a></li>
+      <li><a href="visit.html">Plan Your Visit</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="donate.html">Support</a></li>
+      <li><a href="news.html">News &amp; Blog</a></li>
+      <li class="nav-cta"><a href="rent.html">Rent Our Space</a></li>
+    </ul>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
+      <span class="theme-toggle-icon"></span>
+      <span class="theme-toggle-label">Light</span>
+    </button>
+    <div class="nav-hamburger" role="button" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="nav-mobile">
+    <a href="season.html">Season</a>
+    <a href="series.html">Series &amp; More</a>
+    <a href="boxoffice.html">Box Office</a>
+    <a href="visit.html">Plan Your Visit</a>
+    <a href="about.html">About</a>
+    <a href="donate.html">Support</a>
+    <a href="news.html">News &amp; Blog</a>
+    <a href="rent.html" class="nav-mobile-cta">Rent Our Space</a>
+    <button class="theme-toggle nav-mobile-theme" id="themeToggleMobile" aria-label="Toggle light/dark mode">
+      <span class="theme-toggle-icon"></span>
+      <span class="theme-toggle-label">Light</span>
+    </button>
+  </div>
+
+  <!-- ── Hero ───────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-photo" style="position:absolute;inset:0;background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1538596281419-YX9HJC81HEERZ3EL8FPB/Jungle+Exterior.jpg?format=2500w');background-size:cover;background-position:center 40%;z-index:0;"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-texture"></div>
+    </div>
+    <div class="container hero-content">
+      <p class="label hero-label">Minneapolis · Lyn-Lake · Est. 1991</p>
+      <h1 class="hero-title">Bold Theater.<br>Your Community.</h1>
+      <p class="hero-sub">The Jungle is a living space — for bold productions, emerging voices, and the neighborhood that has shaped us for over 30 years.</p>
+      <div class="hero-actions">
+        <a href="boxoffice.html" class="btn btn-primary">Get Tickets</a>
+        <a href="#season" class="btn btn-outline">See the Season</a>
+        <a href="rent.html" class="btn btn-outline">Rent Our Space</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ── Current Season ─────────────────────────────────── -->
+  <section class="section" id="season">
+    <div class="container">
+      <div class="section-header">
+        <p class="label">2025 / 26 Season</p>
+        <h2>Now Playing &amp; Coming Up</h2>
+        <p>Our mainstage season features bold, resonant work that challenges, entertains, and sparks conversation.</p>
+      </div>
+      <div class="shows-grid">
+        {% for show in shows %}
+        <div class="show-card fade-in">
+          <div class="show-card-img {{ show.image_class }}">
+            <div class="show-card-status {{ show.status_class }}">{{ show.status_label }}</div>
+          </div>
+          <div class="card-body">
+            <p class="label" style="margin-bottom:8px;">{{ show.stage }}</p>
+            <h3>{{ show.title }}</h3>
+            <p>{{ show.description }}</p>
+            {% if show.specialty_nights %}
+            <div class="show-nights">
+              {% for night in show.specialty_nights %}
+              <span class="show-night-tag {{ night.type }}">{{ night.label }}</span>
+              {% endfor %}
+            </div>
+            {% endif %}
+            <a href="{{ show.ticket_link }}" class="btn {% if show.status == 'now-playing' %}btn-primary{% else %}btn-outline{% endif %}" style="margin-top:20px; font-size:0.8rem; padding:10px 20px;">{% if show.status == 'now-playing' %}Get Tickets{% elif show.status == 'upcoming' %}Get Notified{% else %}Learn More{% endif %}</a>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+      <div style="text-align:center; margin-top:48px;">
+        <a href="season.html" class="btn btn-outline">View Full Season →</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── Pay As You Are ────────────────────────────────────── -->
+  <section class="section paya-section">
+    <div class="container">
+      <div class="paya-layout">
+        <div class="paya-text fade-in">
+          <p class="label">Community Access</p>
+          <h2>Pay As You Are</h2>
+          <p class="paya-question">"What if the price of a ticket shouldn't decide who gets to see great theater?"</p>
+          <p>At the Jungle, we believe live theater belongs to everyone. Our Pay As You Are performances let you choose the price that works for you — no questions asked, no explanation needed.</p>
+          <div class="paya-chips">
+            <span class="paya-chip">$15 — Supporter Lite</span>
+            <span class="paya-chip">$35 — Community Rate</span>
+            <span class="paya-chip market">$55 — Market Rate</span>
+            <span class="paya-chip">$75 — Patron</span>
+            <span class="paya-chip">$95 — Champion</span>
+          </div>
+          <a href="boxoffice.html" class="btn btn-primary" style="margin-top:32px;">See Dates</a>
+        </div>
+        <div class="paya-card fade-in">
+          <div class="paya-card-header">
+            <p class="label" style="color:var(--accent);">Upcoming Pay As You Are Performance</p>
+            <h3>Dinner for One</h3>
+          </div>
+          <div class="paya-card-rows">
+            <div class="paya-card-row">
+              <span>Select Sunday matinees each month</span>
+              <span class="paya-row-price">$15 – $95</span>
+            </div>
+            <div class="paya-card-row">
+              <span>Check box office for current dates</span>
+              <span class="paya-row-price">You choose</span>
+            </div>
+          </div>
+          <a href="boxoffice.html" class="btn btn-outline paya-card-cta">Choose Your Price →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── Rental Feature Strip ───────────────────────────── -->
+  <section class="rental-strip">
+    <div class="container">
+      <div class="rental-strip-header">
+        <div>
+          <p class="label">Our Spaces</p>
+          <h2>The Jungle is More Than a Stage</h2>
+        </div>
+        <a href="rent.html" class="btn btn-outline">Explore All Rentals →</a>
+      </div>
+      <div class="rental-cards">
+
+        <a href="rent.html#main-stage" class="rental-card fade-in">
+          <div class="rental-card-badge">Main Stage</div>
+          <h3>The Stage</h3>
+          <p>Professional lighting, full sound, ~150 seats. Ideal for comedy shows, open mics, film screenings, live music, and performances.</p>
+          <div class="rental-card-tags">
+            <span>Comedy Shows</span>
+            <span>Open Mics</span>
+            <span>Live Music</span>
+            <span>+5 more</span>
+          </div>
+          <div class="rental-card-cta">Book the Stage →</div>
+        </a>
+
+        <a href="rent.html#studio" class="rental-card fade-in">
+          <div class="rental-card-badge">Studio Room</div>
+          <h3>The Studio</h3>
+          <p>An intimate, acoustically warm rehearsal space. Perfect for podcasting, workshops, classes, and small group sessions.</p>
+          <div class="rental-card-tags">
+            <span>Podcasting</span>
+            <span>Workshops</span>
+            <span>Classes</span>
+            <span>+3 more</span>
+          </div>
+          <div class="rental-card-cta">Book the Studio →</div>
+        </a>
+
+        <a href="rent.html#lobby" class="rental-card fade-in">
+          <div class="rental-card-badge">Lobby &amp; Bar</div>
+          <h3>The Lobby</h3>
+          <p>Our welcoming bar and lobby space is available for private receptions, launch parties, and intimate gatherings.</p>
+          <div class="rental-card-tags">
+            <span>Receptions</span>
+            <span>Launch Events</span>
+            <span>Private Parties</span>
+          </div>
+          <div class="rental-card-cta">Book the Lobby →</div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── Programming / Classes ──────────────────────────── -->
+  <section class="section programming-section">
+    <div class="container">
+      <div class="programming-layout">
+
+        <div class="programming-text fade-in">
+          <p class="label">Classes &amp; Programming</p>
+          <h2>Learn. Create. Belong.</h2>
+          <p>Whether you're stepping on stage for the first time or sharpening skills you've had for years, the Jungle offers a home for every kind of artist and enthusiast.</p>
+          <div class="programming-list">
+            <div class="prog-item">              <div>
+                <strong>Youth Theater Classes</strong>
+                <span>Ages 5–18 · Studio Room</span>
+              </div>
+            </div>
+            <div class="prog-item">              <div>
+                <strong>Summer Theater Camps</strong>
+                <span>Ages 6–16 · Main Stage + Studio</span>
+              </div>
+            </div>
+            <div class="prog-item">              <div>
+                <strong>Adult Acting &amp; Scene Study</strong>
+                <span>All levels · Studio Room</span>
+              </div>
+            </div>
+            <div class="prog-item">              <div>
+                <strong>Playwriting Workshops</strong>
+                <span>Ongoing · Studio Room</span>
+              </div>
+            </div>
+            <div class="prog-item">              <div>
+                <strong>Improv for Adults</strong>
+                <span>All levels · Studio Room</span>
+              </div>
+            </div>
+          </div>
+          <a href="rent.html#programming" class="btn btn-primary" style="margin-top:32px;">See All Programming</a>
+        </div>
+
+        <div class="programming-visual fade-in">
+          <div class="prog-visual-card prog-card-1">            <strong>Birthday Parties</strong>
+            <p>Stage + backstage experience for kids. Memorable beyond the usual venue.</p>
+            <span class="label" style="margin-top:8px; display:block;">Studio Room · Ages 5–14</span>
+          </div>
+          <div class="prog-visual-card prog-card-2">            <strong>Podcast Studio Rental</strong>
+            <p>Intimate, acoustically warm space for recording your next episode.</p>
+            <span class="label" style="margin-top:8px; display:block;">Studio Room · Hourly</span>
+          </div>
+          <div class="prog-visual-card prog-card-3">            <strong>Open Mic Nights</strong>
+            <p>Bring your set, your poem, your song. The stage is yours.</p>
+            <span class="label" style="margin-top:8px; display:block;">Main Stage · Monthly</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── Neighborhood / About ────────────────────────────── -->
+  <section class="section-sm neighborhood-section">
+    <div class="container">
+      <div class="neighborhood-layout">
+        <div class="neighborhood-text fade-in">
+          <p class="label">Lyn-Lake · Since 1991</p>
+          <h2>Rooted in the Neighborhood</h2>
+          <p>The Jungle has been part of Lyndale Avenue for over thirty years. We're not just a venue — we're a neighbor, a collaborator, and a home for every person who walks through our doors, whether to watch, to create, or to rent a space that inspires.</p>
+          <a href="about.html" class="btn btn-outline" style="margin-top:28px;">About the Jungle</a>
+        </div>
+        <div class="neighborhood-facts fade-in">
+          <div class="fact-item">
+            <span class="fact-number">30+</span>
+            <span class="fact-label">Years in Lyn-Lake</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-number">3</span>
+            <span class="fact-label">Rentable Spaces</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-number">~150</span>
+            <span class="fact-label">Seat Capacity</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-number">400+</span>
+            <span class="fact-label">Events per Year</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── Newsletter / Support ────────────────────────────── -->
+  <section class="support-section">
+    <div class="container">
+      <div class="support-layout">
+        <div class="support-text fade-in">
+          <p class="label">Stay Connected</p>
+          <h2>Be Part of What's Next</h2>
+          <p>Get first access to tickets, class announcements, rental availability, and news from the Jungle.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Your email address" />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+        <div class="support-donate fade-in">
+          <div class="donate-card">
+            <p class="label">Support the Jungle</p>
+            <h3>Keep Bold Theater Alive</h3>
+            <p>The Jungle is a nonprofit. Your support funds productions, youth programming, and community access.</p>
+            <a href="donate.html" class="btn btn-primary" style="margin-top:24px;">Donate Today</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer Photo Strip ───────────────────────────────── -->
+  <div class="footer-photo-strip">
+    <a href="boxoffice.html" class="footer-photo-card">
+      <div class="footer-photo-card-img" style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1538596281419-YX9HJC81HEERZ3EL8FPB/Jungle+Exterior.jpg?format=2500w');"></div>
+      <div class="footer-photo-card-content">
+        <h3>Box Office</h3>
+        <div class="footer-photo-card-cta"><span>Get Tickets</span><span>→</span></div>
+      </div>
+    </a>
+    <a href="season.html" class="footer-photo-card">
+      <div class="footer-photo-card-img" style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1764788916057-HW3V1YKI3IKL8F1DSCZC/DFO-Press-3.jpg');"></div>
+      <div class="footer-photo-card-content">
+        <h3>What's On Stage</h3>
+        <div class="footer-photo-card-cta"><span>See the Season</span><span>→</span></div>
+      </div>
+    </a>
+    <a href="donate.html" class="footer-photo-card">
+      <div class="footer-photo-card-img" style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1669154424169-F3VXWK389EZ58JSNKI6D/GK+Press+2.jpg?format=2500w');"></div>
+      <div class="footer-photo-card-content">
+        <h3>Support the Jungle</h3>
+        <div class="footer-photo-card-cta"><span>Donate Today</span><span>→</span></div>
+      </div>
+    </a>
+  </div>
+
+  <!-- ── Footer ──────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="font-size:1.1rem;">
+            <div class="nav-logo-mark">J</div>
+            Jungle Theater
+          </a>
+          <p>Bold live theater that connects and inspires. Located in the Lyn-Lake neighborhood of Minneapolis since 1991.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Twitter">tw</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Theater</h5>
+          <ul>
+            <li><a href="season.html">Current Season</a></li>
+            <li><a href="series.html">Series &amp; More</a></li>
+            <li><a href="boxoffice.html">Box Office</a></li>
+            <li><a href="flexpass.html">FlexPass</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Rent Our Space</h5>
+          <ul>
+            <li><a href="rent.html#main-stage">The Stage</a></li>
+            <li><a href="rent.html#studio">The Studio</a></li>
+            <li><a href="rent.html#lobby">The Lobby</a></li>
+            <li><a href="rent.html#inquiry">Make an Inquiry</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Visit</h5>
+          <ul>
+            <li><a href="visit.html">2951 Lyndale Ave S</a></li>
+            <li><a href="visit.html">Minneapolis, MN 55408</a></li>
+            <li><a href="visit.html">Plan Your Visit</a></li>
+            <li><a href="visit.html">Accessibility</a></li>
+            <li><a href="visit.html">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Jungle Theater. All rights reserved.</span>
+        <span>Non-profit 501(c)(3) · Minneapolis, MN</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=12"></script>
+  <script>
+    if (window.netlifyIdentity) {
+      window.netlifyIdentity.on("init", user => {
+        if (!user) { window.netlifyIdentity.on("login", () => { document.location.href = "/admin/"; }); }
+      });
+    }
+  </script>
+</body>
+</html>

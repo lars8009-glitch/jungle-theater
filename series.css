@@ -1,0 +1,377 @@
+/* ============================================================
+   JUNGLE THEATER — Series & More Page Styles
+   ============================================================ */
+
+/* ── Fade-in ──────────────────────────────────────────────── */
+.fade-in {
+  opacity: 1;
+  transform: none;
+}
+.fade-in.visible {
+  animation: fadeInUp 0.45s ease;
+}
+@keyframes fadeInUp {
+  from { opacity: 0.01; transform: translateY(16px); }
+  to   { opacity: 1;    transform: none; }
+}
+
+/* ── Series Hero ─────────────────────────────────────────── */
+.series-hero {
+  background:
+    radial-gradient(circle at 70% 25%, rgba(152,148,196,0.1) 0%, transparent 55%),
+    radial-gradient(circle at 15% 75%, rgba(192,69,53,0.07) 0%, transparent 45%),
+    radial-gradient(circle at 50% 50%, rgba(152,148,196,0.04) 0%, transparent 70%),
+    var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+.series-hero h1 {
+  font-size: clamp(3rem, 8vw, 6.5rem);
+  line-height: 0.95;
+  margin: 16px 0 24px;
+}
+.series-hero-sub {
+  font-size: 1.2rem;
+  max-width: 560px;
+  line-height: 1.7;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+/* ── Shared Section Header ───────────────────────────────── */
+.series-section-header {
+  margin-bottom: 48px;
+}
+.series-section-header h2 {
+  margin: 10px 0 16px;
+}
+.series-section-desc {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--text-muted);
+  max-width: 640px;
+}
+
+/* ── Active nav override ─────────────────────────────────── */
+.nav-links .nav-cta-current a {
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  padding: 8px 18px;
+  border-radius: var(--radius);
+}
+
+/* ── Greenhouse Series ───────────────────────────────────── */
+.greenhouse-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.greenhouse-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.greenhouse-card:hover {
+  border-color: var(--border-light);
+  transform: translateY(-2px);
+}
+.greenhouse-tag {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--lavender);
+  background: var(--lavender-glow);
+  border: 1px solid rgba(152,148,196,0.18);
+  padding: 5px 12px;
+  border-radius: var(--radius);
+}
+.greenhouse-title {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.3;
+  margin: 0;
+}
+.greenhouse-playwright {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  font-style: italic;
+  margin: 0;
+}
+.greenhouse-date {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.greenhouse-date-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+.greenhouse-date-value {
+  font-size: 0.9rem;
+  color: var(--text);
+  font-weight: 500;
+}
+.greenhouse-excerpt {
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+  margin: 0;
+  flex: 1;
+}
+.greenhouse-btn {
+  align-self: flex-start;
+  margin-top: 8px;
+}
+
+/* ── Community Events ────────────────────────────────────── */
+.community-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.community-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.community-card:hover {
+  border-color: var(--border-light);
+  transform: translateY(-2px);
+}
+.community-icon {
+  font-size: 1.8rem;
+  line-height: 1;
+}
+.community-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.community-card-content h3 {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0;
+}
+.community-schedule {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0;
+}
+.community-card-content > p:last-of-type {
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+  margin: 0;
+}
+.community-location {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  padding: 4px 10px;
+  border-radius: var(--radius);
+  margin-top: 4px;
+}
+
+/* ── Education & Outreach ────────────────────────────────── */
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.education-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.education-card:hover {
+  border-color: var(--border-light);
+  transform: translateY(-2px);
+}
+.education-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.education-card-header h3 {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0;
+}
+.education-badge {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: rgba(192,69,53,0.08);
+  border: 1px solid rgba(192,69,53,0.15);
+  padding: 4px 10px;
+  border-radius: var(--radius);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.education-card > p {
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+  margin: 0;
+  flex: 1;
+}
+.education-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border-top: 1px solid var(--border);
+}
+.education-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+.education-detail:last-child {
+  border-bottom: none;
+}
+.education-detail-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+.education-detail span:last-child {
+  font-size: 0.85rem;
+  color: var(--text);
+}
+.education-btn {
+  align-self: flex-start;
+  margin-top: 4px;
+}
+
+/* ── Past Series Highlights ──────────────────────────────── */
+.series-past {
+  background: var(--bg);
+}
+.past-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.past-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  opacity: 0.75;
+  transition: opacity 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+.past-card:hover {
+  opacity: 1;
+  border-color: var(--border-light);
+  transform: translateY(-2px);
+}
+.past-card-year {
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  color: var(--text-dim);
+}
+.past-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0;
+  line-height: 1.4;
+}
+.past-card h3 em {
+  font-style: italic;
+}
+.past-card-author {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-style: italic;
+  margin: 0;
+}
+.past-card-desc {
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--text-dim);
+  margin: 0;
+  margin-top: 4px;
+}
+
+/* ── Responsive ──────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .greenhouse-grid,
+  .community-grid,
+  .education-grid,
+  .past-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+@media (max-width: 600px) {
+  .series-hero h1 {
+    font-size: clamp(2.4rem, 10vw, 3.5rem);
+  }
+  .series-hero-sub {
+    font-size: 1.05rem;
+  }
+  .series-section-desc {
+    font-size: 0.95rem;
+  }
+  .greenhouse-card,
+  .community-card,
+  .education-card {
+    padding: 24px 20px;
+  }
+  .past-card {
+    padding: 20px 18px;
+  }
+}

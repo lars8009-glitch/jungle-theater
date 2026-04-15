@@ -1,0 +1,54 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "static/images"
+public_folder: "/images"
+
+collections:
+  - name: "shows"
+    label: "Shows"
+    folder: "content/shows"
+    create: true
+    slug: "{{slug}}"
+    sortable_fields: ["order", "title"]
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Stage", name: "stage", widget: "select", options: ["Main Stage", "Studio Room", "Greenhouse Series"], default: "Main Stage" }
+      - { label: "Status", name: "status", widget: "select", options:
+          - { label: "Now Playing", value: "now-playing" }
+          - { label: "Coming Soon", value: "upcoming" }
+          - { label: "Series", value: "series" }
+        }
+      - { label: "Description", name: "description", widget: "text" }
+      - { label: "Run Dates", name: "dates", widget: "string" }
+      - { label: "Price Range", name: "price", widget: "string", required: false }
+      - { label: "Ticket Link", name: "ticket_link", widget: "string", default: "boxoffice.html" }
+      - label: "Specialty Nights"
+        name: "specialty_nights"
+        widget: "list"
+        required: false
+        fields:
+          - { label: "Type", name: "type", widget: "select", options:
+              - { label: "Industry Night", value: "bash" }
+              - { label: "Pay As You Are", value: "access" }
+              - { label: "Opening Night", value: "opening" }
+            }
+          - { label: "Label", name: "label", widget: "string" }
+      - { label: "Image CSS Class", name: "image_class", widget: "string", default: "show-card-img-1", hint: "CSS class for the show card background image" }
+      - { label: "Display Order", name: "order", widget: "number", default: 10, value_type: "int" }
+
+  - name: "news"
+    label: "News & Blog"
+    folder: "content/news"
+    create: true
+    slug: "{{year}}-{{month}}-{{slug}}"
+    sortable_fields: ["date", "title"]
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Publish Date", name: "date", widget: "datetime" }
+      - { label: "Category", name: "category", widget: "select", options: ["News", "Community", "Behind the Scenes", "Press", "Education", "Events"], default: "News" }
+      - { label: "Excerpt", name: "excerpt", widget: "text", hint: "Short summary shown on the news listing page" }
+      - { label: "Featured Image URL", name: "image_url", widget: "string", required: false, hint: "Full URL to the card background image" }
+      - { label: "Link", name: "link", widget: "string", default: "news.html" }
+      - { label: "Body", name: "body", widget: "markdown", required: false }

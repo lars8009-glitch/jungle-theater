@@ -1,0 +1,371 @@
+/* ============================================================
+   JUNGLE THEATER — FlexPass Page Styles
+   ============================================================ */
+
+/* ── Fade-in ──────────────────────────────────────────────── */
+.fade-in {
+  opacity: 1;
+  transform: none;
+}
+.fade-in.visible {
+  animation: fadeInUp 0.45s ease;
+}
+@keyframes fadeInUp {
+  from { opacity: 0.01; transform: translateY(16px); }
+  to   { opacity: 1;    transform: none; }
+}
+
+/* ── Hero ─────────────────────────────────────────────────── */
+.flexpass-hero {
+  background:
+    radial-gradient(circle at 70% 25%, rgba(152,148,196,0.14) 0%, transparent 50%),
+    radial-gradient(circle at 20% 80%, rgba(152,148,196,0.08) 0%, transparent 45%),
+    radial-gradient(circle at 90% 80%, rgba(192,69,53,0.05) 0%, transparent 40%),
+    var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+.flexpass-hero h1 {
+  font-size: clamp(3rem, 8vw, 6.5rem);
+  line-height: 0.95;
+  margin: 16px 0 24px;
+}
+.flexpass-hero-sub {
+  font-size: 1.15rem;
+  max-width: 560px;
+  line-height: 1.75;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+/* ── How It Works ─────────────────────────────────────────── */
+.flexpass-how-section h2 {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  margin: 12px 0 32px;
+}
+.flexpass-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.flexpass-step {
+  background: var(--bg-card);
+  padding: 36px 28px;
+  border-right: 1px solid var(--border);
+}
+.flexpass-step:last-child {
+  border-right: none;
+}
+.flexpass-step-number {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  color: var(--accent);
+  margin-bottom: 14px;
+  line-height: 1;
+}
+.flexpass-step h4 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+.flexpass-step p {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* ── Pricing ──────────────────────────────────────────────── */
+.flexpass-pricing-section h2 {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  margin: 12px 0 12px;
+}
+.flexpass-pricing-intro {
+  font-size: 1rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  max-width: 540px;
+  margin-bottom: 40px;
+}
+.flexpass-pricing-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+.flexpass-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 40px 32px;
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-top: 3px solid var(--accent);
+}
+.flexpass-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+}
+.flexpass-card-featured {
+  border-top: 3px solid var(--lavender);
+}
+.flexpass-badge {
+  position: absolute;
+  top: -1px;
+  right: 24px;
+  background: var(--lavender);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 0 0 var(--radius) var(--radius);
+}
+.flexpass-card-header {
+  margin-bottom: 28px;
+}
+.flexpass-card-header h3 {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  letter-spacing: 0.02em;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+.flexpass-price {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 4vw, 3.2rem);
+  color: var(--text);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.flexpass-savings {
+  font-size: 0.85rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+.flexpass-benefits {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.flexpass-benefits li {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.flexpass-check {
+  color: var(--accent);
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+.flexpass-card-featured .flexpass-check {
+  color: var(--lavender);
+}
+.flexpass-card-btn {
+  width: 100%;
+  justify-content: center;
+  padding: 16px;
+  font-size: 1rem;
+}
+
+/* ── Member Benefits ──────────────────────────────────────── */
+.flexpass-benefits-section h2 {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  margin: 12px 0 12px;
+}
+.flexpass-benefits-intro {
+  font-size: 1rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  max-width: 540px;
+  margin-bottom: 36px;
+}
+.flexpass-perks-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.flexpass-perk {
+  background: var(--bg-card);
+  padding: 36px 28px;
+}
+.flexpass-perk:nth-child(odd) {
+  border-right: 1px solid var(--border);
+}
+.flexpass-perk:nth-child(-n+2) {
+  border-bottom: 1px solid var(--border);
+}
+.flexpass-perk-icon {
+  font-size: 1.5rem;
+  margin-bottom: 14px;
+  display: block;
+}
+.flexpass-perk h4 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+.flexpass-perk p {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* ── FAQ ──────────────────────────────────────────────────── */
+.flexpass-faq-section h2 {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  margin: 12px 0 32px;
+}
+.flexpass-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  max-width: 720px;
+}
+.flexpass-faq-item {
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-card);
+}
+.flexpass-faq-item:last-child { border-bottom: none; }
+.flexpass-faq-item summary {
+  padding: 16px 22px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.15s;
+  user-select: none;
+}
+.flexpass-faq-item summary::-webkit-details-marker { display: none; }
+.flexpass-faq-item summary::after {
+  content: '+';
+  font-size: 1.1rem;
+  color: var(--text-dim);
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+  margin-left: 12px;
+}
+.flexpass-faq-item[open] summary::after {
+  transform: rotate(45deg);
+}
+.flexpass-faq-item summary:hover { background: var(--bg-elevated); }
+.flexpass-faq-item p {
+  padding: 0 22px 16px;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* ── Bottom CTA ───────────────────────────────────────────── */
+.flexpass-cta {
+  text-align: center;
+  padding: 48px 32px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  position: relative;
+  overflow: hidden;
+}
+.flexpass-cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(152,148,196,0.07) 0%, transparent 60%);
+  pointer-events: none;
+}
+.flexpass-cta h2 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  margin-bottom: 12px;
+  position: relative;
+}
+.flexpass-cta p {
+  font-size: 1rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  max-width: 480px;
+  margin: 0 auto 28px;
+  position: relative;
+}
+.flexpass-cta-btn {
+  padding: 16px 40px;
+  font-size: 1rem;
+  position: relative;
+}
+.flexpass-cta-phone {
+  display: block;
+  margin-top: 16px;
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  position: relative;
+}
+.flexpass-cta-phone a {
+  color: var(--accent);
+  text-decoration: none;
+}
+.flexpass-cta-phone a:hover {
+  text-decoration: underline;
+}
+
+/* ── Responsive ───────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .flexpass-steps {
+    grid-template-columns: 1fr;
+  }
+  .flexpass-step {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+  .flexpass-step:last-child {
+    border-bottom: none;
+  }
+  .flexpass-pricing-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .flexpass-perks-grid {
+    grid-template-columns: 1fr;
+  }
+  .flexpass-perk {
+    border-right: none !important;
+    border-bottom: 1px solid var(--border) !important;
+  }
+  .flexpass-perk:last-child {
+    border-bottom: none !important;
+  }
+}
+@media (max-width: 600px) {
+  .flexpass-card {
+    padding: 32px 24px;
+  }
+  .flexpass-cta {
+    padding: 36px 24px;
+  }
+  .flexpass-faq-list {
+    max-width: 100%;
+  }
+}

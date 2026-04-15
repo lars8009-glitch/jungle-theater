@@ -1,0 +1,356 @@
+/* ============================================================
+   JUNGLE THEATER — Plan Your Visit Page Styles
+   ============================================================ */
+
+/* ── Fade-in ──────────────────────────────────────────────── */
+.fade-in {
+  opacity: 1;
+  transform: none;
+}
+.fade-in.visible {
+  animation: fadeInUp 0.45s ease;
+}
+@keyframes fadeInUp {
+  from { opacity: 0.01; transform: translateY(16px); }
+  to   { opacity: 1;    transform: none; }
+}
+
+/* ── Hero ─────────────────────────────────────────────────── */
+.visit-hero {
+  background:
+    radial-gradient(circle at 75% 30%, rgba(152,148,196,0.09) 0%, transparent 50%),
+    radial-gradient(circle at 15% 70%, rgba(192,69,53,0.06) 0%, transparent 45%),
+    var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+.visit-hero h1 {
+  font-size: clamp(3rem, 8vw, 6.5rem);
+  line-height: 0.95;
+  margin: 16px 0 24px;
+}
+.visit-hero-sub {
+  font-size: 1.15rem;
+  max-width: 560px;
+  line-height: 1.75;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+/* ── Info Cards ───────────────────────────────────────────── */
+.visit-info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.visit-info-card {
+  background: var(--bg-card);
+  padding: 36px 28px;
+  border-right: 1px solid var(--border);
+}
+.visit-info-card:last-child {
+  border-right: none;
+}
+.visit-info-icon {
+  font-size: 1.6rem;
+  margin-bottom: 14px;
+  display: block;
+}
+.visit-info-card h4 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+.visit-info-card p {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+  margin: 0 0 10px;
+}
+.visit-info-card p:last-child { margin-bottom: 0; }
+.visit-info-note {
+  font-size: 0.8rem !important;
+  color: var(--text-dim) !important;
+  line-height: 1.6 !important;
+  border-top: 1px solid var(--border);
+  padding-top: 10px;
+  margin-top: 4px !important;
+}
+
+/* ── Page Layout ──────────────────────────────────────────── */
+.visit-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+/* ── Form Column ──────────────────────────────────────────── */
+.visit-form-col h2 {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  margin: 12px 0 12px;
+}
+.visit-form-desc {
+  font-size: 1rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+.visit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Reuse shared form styles from styles.css; add page-specific overrides */
+.visit-form .form-group input,
+.visit-form .form-group select,
+.visit-form .form-group textarea {
+  background: var(--bg);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  color: var(--text);
+  font-size: 0.9rem;
+  font-family: var(--font-sans);
+  transition: border-color var(--transition);
+  width: 100%;
+}
+.visit-form .form-group input:focus,
+.visit-form .form-group select:focus,
+.visit-form .form-group textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-glow);
+}
+.visit-form .form-group input::placeholder,
+.visit-form .form-group textarea::placeholder {
+  color: var(--text-dim);
+}
+.visit-form .form-group label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.visit-form .form-group select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%238a8a8a' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  cursor: pointer;
+}
+.visit-form .form-group select option {
+  background: var(--bg-elevated);
+  color: var(--text);
+}
+.visit-form .form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+  line-height: 1.6;
+}
+.visit-form .form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.visit-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.visit-submit {
+  width: 100%;
+  justify-content: center;
+  padding: 16px;
+  font-size: 1rem;
+}
+.visit-fine-print {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  text-align: center;
+  margin-top: -8px;
+}
+
+/* ── Contact Column ───────────────────────────────────────── */
+.visit-contact-col {
+  padding-top: 8px;
+}
+.visit-contact-col > .label {
+  margin-bottom: 20px;
+}
+.visit-contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-bottom: 28px;
+}
+.visit-contact-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 22px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-card);
+  gap: 16px;
+}
+.visit-contact-item:last-child { border-bottom: none; }
+.visit-contact-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  flex-shrink: 0;
+}
+.visit-contact-item a {
+  font-size: 0.9rem;
+  color: var(--accent);
+  text-decoration: none;
+  text-align: right;
+}
+.visit-contact-item a:hover { text-decoration: underline; }
+
+/* ── Map Box ──────────────────────────────────────────────── */
+.visit-map-box {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--bg-card);
+  padding: 40px 32px;
+  text-align: center;
+  margin-bottom: 28px;
+  position: relative;
+  overflow: hidden;
+}
+.visit-map-box::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 60% 40%, rgba(152,148,196,0.06) 0%, transparent 60%);
+  pointer-events: none;
+}
+.visit-map-box .map-address {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  letter-spacing: 0.03em;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+.visit-map-box .map-city {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+.visit-map-box .map-neighborhood {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--lavender);
+}
+
+/* ── FAQ ──────────────────────────────────────────────────── */
+.visit-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.visit-faq-item {
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-card);
+}
+.visit-faq-item:last-child { border-bottom: none; }
+.visit-faq-item summary {
+  padding: 16px 22px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.15s;
+  user-select: none;
+}
+.visit-faq-item summary::-webkit-details-marker { display: none; }
+.visit-faq-item summary::after {
+  content: '+';
+  font-size: 1.1rem;
+  color: var(--text-dim);
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+  margin-left: 12px;
+}
+.visit-faq-item[open] summary::after {
+  transform: rotate(45deg);
+}
+.visit-faq-item summary:hover { background: var(--bg-elevated); }
+.visit-faq-item p {
+  padding: 0 22px 16px;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin: 0;
+}
+.visit-faq-item p a {
+  color: var(--accent);
+  text-decoration: none;
+}
+.visit-faq-item p a:hover { text-decoration: underline; }
+
+/* ── Responsive ───────────────────────────────────────────── */
+@media (max-width: 1000px) {
+  .visit-info-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .visit-info-card {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+  .visit-info-card:nth-child(odd) {
+    border-right: 1px solid var(--border);
+  }
+  .visit-info-card:nth-last-child(-n+2) {
+    border-bottom: none;
+  }
+  .visit-layout {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}
+@media (max-width: 600px) {
+  .visit-info-grid {
+    grid-template-columns: 1fr;
+  }
+  .visit-info-card {
+    border-right: none !important;
+    border-bottom: 1px solid var(--border) !important;
+  }
+  .visit-info-card:last-child {
+    border-bottom: none !important;
+  }
+  .visit-form .form-row {
+    grid-template-columns: 1fr;
+  }
+  .visit-contact-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+  .visit-contact-item a {
+    text-align: left;
+  }
+}

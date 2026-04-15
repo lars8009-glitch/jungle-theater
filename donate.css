@@ -1,0 +1,247 @@
+/* ============================================================
+   JUNGLE THEATER — Donate Page Styles
+   ============================================================ */
+
+/* ── Fade-in ──────────────────────────────────────────────── */
+.fade-in {
+  opacity: 1;
+  transform: none;
+}
+.fade-in.visible {
+  animation: fadeInUp 0.45s ease;
+}
+@keyframes fadeInUp {
+  from { opacity: 0.01; transform: translateY(16px); }
+  to   { opacity: 1;    transform: none; }
+}
+
+/* ── Hero ─────────────────────────────────────────────────── */
+.donate-hero {
+  background:
+    radial-gradient(circle at 85% 20%, rgba(192,69,53,0.10) 0%, transparent 50%),
+    radial-gradient(circle at 10% 75%, rgba(192,69,53,0.06) 0%, transparent 45%),
+    var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+.donate-hero h1 {
+  font-size: clamp(3rem, 8vw, 6.5rem);
+  line-height: 0.95;
+  margin: 16px 0 24px;
+}
+.donate-hero-sub {
+  font-size: 1.15rem;
+  max-width: 560px;
+  line-height: 1.75;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+/* ── Impact Stats ─────────────────────────────────────────── */
+.donate-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.donate-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 36px 32px;
+  background: var(--bg-card);
+}
+.donate-stat + .donate-stat {
+  border-left: 1px solid var(--border);
+}
+.donate-stat-number {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  color: var(--accent);
+  line-height: 1;
+}
+.donate-stat-label {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ── Main Layout ──────────────────────────────────────────── */
+.donate-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+/* ── Donation Form ────────────────────────────────────────── */
+.donate-form-col h2 {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  margin: 12px 0 32px;
+}
+.donate-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Amount grid */
+.amount-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 4px;
+}
+.amount-btn {
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  letter-spacing: 0.02em;
+  padding: 14px 8px;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, color 0.15s;
+}
+.amount-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.amount-btn-selected {
+  border-color: var(--accent);
+  background: rgba(192,69,53,0.08);
+  color: var(--accent);
+}
+.amount-btn-other {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+/* Custom amount input */
+.amount-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.amount-dollar {
+  position: absolute;
+  left: 14px;
+  color: var(--text-muted);
+  font-size: 1rem;
+  pointer-events: none;
+}
+.amount-input-wrap input {
+  padding-left: 28px;
+}
+
+/* Frequency toggle */
+.frequency-toggle {
+  display: flex;
+  gap: 0;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-top: 4px;
+}
+.freq-btn {
+  flex: 1;
+  background: var(--bg-card);
+  border: none;
+  border-right: 1px solid var(--border-light);
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 12px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+.freq-btn:last-child { border-right: none; }
+.freq-btn:hover { color: var(--text); }
+.freq-btn-selected {
+  background: var(--accent);
+  color: var(--white);
+}
+
+/* Submit */
+.donate-submit {
+  width: 100%;
+  justify-content: center;
+  padding: 18px;
+  font-size: 1rem;
+}
+.donate-fine-print {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  line-height: 1.6;
+  text-align: center;
+  margin-top: -8px;
+}
+
+/* ── Why Give ─────────────────────────────────────────────── */
+.donate-why {
+  padding-top: 8px;
+}
+.donate-why > .label { margin-bottom: 24px; }
+.donate-why-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-bottom: 32px;
+}
+.donate-why-item {
+  padding: 24px 28px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-card);
+  transition: background 0.15s;
+}
+.donate-why-item:last-child { border-bottom: none; }
+.donate-why-item h4 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--text);
+}
+.donate-why-item p {
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+  margin: 0;
+}
+.donate-contact-note {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.85rem;
+}
+.donate-contact-note strong { color: var(--text); }
+.donate-contact-note span { color: var(--text-muted); }
+.donate-contact-note a { color: var(--accent); text-decoration: none; }
+.donate-contact-note a:hover { text-decoration: underline; }
+
+/* ── Responsive ───────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .donate-stat-grid { grid-template-columns: repeat(2, 1fr); }
+  .donate-stat + .donate-stat { border-left: none; }
+  .donate-stat:nth-child(odd) { border-right: 1px solid var(--border); }
+  .donate-stat:nth-child(1),
+  .donate-stat:nth-child(2) { border-bottom: 1px solid var(--border); }
+}
+@media (max-width: 800px) {
+  .donate-layout { grid-template-columns: 1fr; gap: 48px; }
+}
+@media (max-width: 500px) {
+  .donate-stat-grid { grid-template-columns: 1fr 1fr; }
+  .amount-grid { grid-template-columns: repeat(2, 1fr); }
+}

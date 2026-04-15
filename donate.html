@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Support — Jungle Theater</title>
+  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="donate.css?v=1" />
+</head>
+<body>
+
+  <!-- ── Navigation ─────────────────────────────────────── -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">Jungle Theater</a>
+    <ul class="nav-links">
+      <li><a href="season.html">Season</a></li>
+      <li><a href="series.html">Series &amp; More</a></li>
+      <li><a href="boxoffice.html">Box Office</a></li>
+      <li><a href="visit.html">Plan Your Visit</a></li>
+      <li><a href="about.html">About</a></li>
+      <li class="nav-cta-current"><a href="donate.html">Support</a></li>
+      <li><a href="news.html">News &amp; Blog</a></li>
+      <li class="nav-cta"><a href="rent.html">Rent Our Space</a></li>
+    </ul>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
+      <span class="theme-toggle-icon"></span>
+      <span class="theme-toggle-label">Light</span>
+    </button>
+    <div class="nav-hamburger" role="button" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="nav-mobile">
+    <a href="season.html">Season</a>
+    <a href="series.html">Series &amp; More</a>
+    <a href="boxoffice.html">Box Office</a>
+    <a href="visit.html">Plan Your Visit</a>
+    <a href="about.html">About</a>
+    <a href="donate.html">Support</a>
+    <a href="news.html">News &amp; Blog</a>
+    <a href="rent.html" class="nav-mobile-cta">Rent Our Space</a>
+    <button class="theme-toggle nav-mobile-theme" id="themeToggleMobile" aria-label="Toggle light/dark mode">
+      <span class="theme-toggle-icon"></span>
+      <span class="theme-toggle-label">Light</span>
+    </button>
+  </div>
+
+  <!-- ── Hero ───────────────────────────────────────────── -->
+  <section class="page-hero donate-hero">
+    <div class="container">
+      <p class="label">Nonprofit · 501(c)(3)</p>
+      <h1>Support the<br>Jungle Theater</h1>
+      <p class="donate-hero-sub">Bold theater doesn't happen without bold support. Your gift funds the productions, artists, and community programs that make the Jungle possible.</p>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── Impact Stats ───────────────────────────────────── -->
+  <section class="section donate-impact">
+    <div class="container">
+      <div class="donate-stat-grid fade-in">
+        <div class="donate-stat">
+          <span class="donate-stat-number">34+</span>
+          <span class="donate-stat-label">Years of Bold Theater</span>
+        </div>
+        <div class="donate-stat">
+          <span class="donate-stat-number">6</span>
+          <span class="donate-stat-label">Productions per Season</span>
+        </div>
+        <div class="donate-stat">
+          <span class="donate-stat-number">400+</span>
+          <span class="donate-stat-label">Events &amp; Programs per Year</span>
+        </div>
+        <div class="donate-stat">
+          <span class="donate-stat-number">75%</span>
+          <span class="donate-stat-label">Funding from Donations</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── Donation Form + Why Give ───────────────────────── -->
+  <section class="section donate-main">
+    <div class="container">
+      <div class="donate-layout">
+
+        <!-- Form -->
+        <div class="donate-form-col fade-in">
+          <p class="label">Make a Gift</p>
+          <h2>Choose Your Impact</h2>
+
+          <form class="donate-form">
+            <div class="form-group">
+              <label>Gift Amount</label>
+              <div class="amount-grid">
+                <button type="button" class="amount-btn" data-amount="25">$25</button>
+                <button type="button" class="amount-btn" data-amount="50">$50</button>
+                <button type="button" class="amount-btn amount-btn-selected" data-amount="100">$100</button>
+                <button type="button" class="amount-btn" data-amount="250">$250</button>
+                <button type="button" class="amount-btn" data-amount="500">$500</button>
+                <button type="button" class="amount-btn amount-btn-other" data-amount="other">Other</button>
+              </div>
+            </div>
+
+            <div class="form-group" id="custom-amount-group" style="display:none;">
+              <label for="custom-amount">Custom Amount</label>
+              <div class="amount-input-wrap">
+                <span class="amount-dollar">$</span>
+                <input type="number" id="custom-amount" min="1" placeholder="Enter amount" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Frequency</label>
+              <div class="frequency-toggle">
+                <button type="button" class="freq-btn freq-btn-selected" data-freq="once">One-time</button>
+                <button type="button" class="freq-btn" data-freq="monthly">Monthly</button>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="d-fname">First Name</label>
+                <input type="text" id="d-fname" placeholder="Jane" />
+              </div>
+              <div class="form-group">
+                <label for="d-lname">Last Name</label>
+                <input type="text" id="d-lname" placeholder="Smith" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="d-email">Email</label>
+              <input type="email" id="d-email" placeholder="jane@example.com" />
+            </div>
+
+            <button type="submit" class="btn btn-primary donate-submit">Donate Now</button>
+            <p class="donate-fine-print">The Jungle Theater is a nonprofit 501(c)(3). Your donation is tax-deductible to the fullest extent of the law.</p>
+          </form>
+        </div>
+
+        <!-- Why Give -->
+        <div class="donate-why fade-in">
+          <p class="label">Where Your Gift Goes</p>
+          <div class="donate-why-list">
+            <div class="donate-why-item">
+              <h4>Productions &amp; Artists</h4>
+              <p>Every production is a collaboration between Jungle staff and Twin Cities artists. Your gift pays fair wages and brings ambitious work to life.</p>
+            </div>
+            <div class="donate-why-item">
+              <h4>Youth Programs</h4>
+              <p>From theater camps to school residencies, we invest in the next generation of storytellers — regardless of their ability to pay.</p>
+            </div>
+            <div class="donate-why-item">
+              <h4>Community Access</h4>
+              <p>Subsidized tickets, pay-what-you-can nights, and free community events keep the Jungle open to everyone in Minneapolis.</p>
+            </div>
+            <div class="donate-why-item">
+              <h4>The Building</h4>
+              <p>We own and maintain a historic neighborhood theater. Gifts help us keep this irreplaceable space thriving for decades to come.</p>
+            </div>
+          </div>
+
+          <div class="donate-contact-note">
+            <strong>Questions about giving?</strong>
+            <span>Contact us at <a class="email-link" data-user="development" data-domain="jungletheater.org"></a></span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer Photo Strip ───────────────────────────────── -->
+  <div class="footer-photo-strip">
+    <a href="boxoffice.html" class="footer-photo-card">
+      <div class="footer-photo-card-img" style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1538596281419-YX9HJC81HEERZ3EL8FPB/Jungle+Exterior.jpg?format=2500w');"></div>
+      <div class="footer-photo-card-content">
+        <h3>Box Office</h3>
+        <div class="footer-photo-card-cta"><span>Get Tickets</span><span>→</span></div>
+      </div>
+    </a>
+    <a href="season.html" class="footer-photo-card">
+      <div class="footer-photo-card-img" style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1764788916057-HW3V1YKI3IKL8F1DSCZC/DFO-Press-3.jpg');"></div>
+      <div class="footer-photo-card-content">
+        <h3>What's On Stage</h3>
+        <div class="footer-photo-card-cta"><span>See the Season</span><span>→</span></div>
+      </div>
+    </a>
+    <a href="rent.html" class="footer-photo-card">
+      <div class="footer-photo-card-img" style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1669154424169-F3VXWK389EZ58JSNKI6D/GK+Press+2.jpg?format=2500w');"></div>
+      <div class="footer-photo-card-content">
+        <h3>Rent Our Space</h3>
+        <div class="footer-photo-card-cta"><span>Explore Spaces</span><span>→</span></div>
+      </div>
+    </a>
+  </div>
+
+  <!-- ── Footer ──────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="font-size:1.1rem;">
+            <div class="nav-logo-mark">J</div>
+            Jungle Theater
+          </a>
+          <p>Bold live theater that connects and inspires. Located in the Lyn-Lake neighborhood of Minneapolis since 1991.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Twitter">tw</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Theater</h5>
+          <ul>
+            <li><a href="season.html">Current Season</a></li>
+            <li><a href="series.html">Series &amp; More</a></li>
+            <li><a href="boxoffice.html">Box Office</a></li>
+            <li><a href="flexpass.html">FlexPass</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Rent Our Space</h5>
+          <ul>
+            <li><a href="rent.html#main-stage">The Stage</a></li>
+            <li><a href="rent.html#studio">The Studio</a></li>
+            <li><a href="rent.html#lobby">The Lobby</a></li>
+            <li><a href="rent.html#inquiry">Make an Inquiry</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Visit</h5>
+          <ul>
+            <li><a href="visit.html">2951 Lyndale Ave S</a></li>
+            <li><a href="visit.html">Minneapolis, MN 55408</a></li>
+            <li><a href="visit.html">Plan Your Visit</a></li>
+            <li><a href="visit.html">Accessibility</a></li>
+            <li><a href="visit.html">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Jungle Theater. All rights reserved.</span>
+        <span>Non-profit 501(c)(3) · Minneapolis, MN</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=12"></script>
+  <script>
+    // Amount buttons
+    document.querySelectorAll('.amount-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.amount-btn').forEach(b => b.classList.remove('amount-btn-selected'));
+        btn.classList.add('amount-btn-selected');
+        const customGroup = document.getElementById('custom-amount-group');
+        customGroup.style.display = btn.dataset.amount === 'other' ? '' : 'none';
+        if (btn.dataset.amount !== 'other') document.getElementById('custom-amount').value = '';
+      });
+    });
+
+    // Frequency buttons
+    document.querySelectorAll('.freq-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.freq-btn').forEach(b => b.classList.remove('freq-btn-selected'));
+        btn.classList.add('freq-btn-selected');
+      });
+    });
+
+    // Form submit
+    document.querySelector('.donate-form').addEventListener('submit', e => {
+      e.preventDefault();
+      const submitBtn = e.target.querySelector('.donate-submit');
+      submitBtn.textContent = 'Thank You!';
+      submitBtn.style.background = '#2d7a4f';
+      submitBtn.disabled = true;
+      setTimeout(() => {
+        submitBtn.textContent = 'Donate Now';
+        submitBtn.style.background = '';
+        submitBtn.disabled = false;
+        e.target.reset();
+        document.querySelectorAll('.amount-btn').forEach(b => b.classList.remove('amount-btn-selected'));
+        document.querySelector('[data-amount="100"]').classList.add('amount-btn-selected');
+        document.querySelectorAll('.freq-btn').forEach(b => b.classList.remove('freq-btn-selected'));
+        document.querySelector('[data-freq="once"]').classList.add('freq-btn-selected');
+        document.getElementById('custom-amount-group').style.display = 'none';
+      }, 4000);
+    });
+  </script>
+</body>
+</html>

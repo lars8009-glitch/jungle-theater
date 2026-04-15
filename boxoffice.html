@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Box Office — Jungle Theater</title>
+  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="boxoffice.css?v=1" />
+</head>
+<body>
+
+  <!-- ── Navigation ─────────────────────────────────────── -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">Jungle Theater</a>
+    <ul class="nav-links">
+      <li><a href="season.html">Season</a></li>
+      <li><a href="series.html">Series &amp; More</a></li>
+      <li class="nav-cta-current"><a href="boxoffice.html">Box Office</a></li>
+      <li><a href="visit.html">Plan Your Visit</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="donate.html">Support</a></li>
+      <li><a href="news.html">News &amp; Blog</a></li>
+      <li class="nav-cta"><a href="rent.html">Rent Our Space</a></li>
+    </ul>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
+      <span class="theme-toggle-icon"></span>
+      <span class="theme-toggle-label">Light</span>
+    </button>
+    <div class="nav-hamburger" role="button" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="nav-mobile">
+    <a href="season.html">Season</a>
+    <a href="series.html">Series &amp; More</a>
+    <a href="boxoffice.html">Box Office</a>
+    <a href="visit.html">Plan Your Visit</a>
+    <a href="about.html">About</a>
+    <a href="donate.html">Support</a>
+    <a href="news.html">News &amp; Blog</a>
+    <a href="rent.html" class="nav-mobile-cta">Rent Our Space</a>
+    <button class="theme-toggle nav-mobile-theme" id="themeToggleMobile" aria-label="Toggle light/dark mode">
+      <span class="theme-toggle-icon"></span>
+      <span class="theme-toggle-label">Light</span>
+    </button>
+  </div>
+
+  <!-- ── Hero ───────────────────────────────────────────── -->
+  <section class="page-hero boxoffice-hero">
+    <div class="container">
+      <p class="label">Tickets &amp; Info</p>
+      <h1>Box<br>Office</h1>
+      <p class="boxoffice-hero-sub">Get tickets, learn about pricing options, and find answers to your most common questions.</p>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── Now On Sale ────────────────────────────────────── -->
+  <section class="section bo-onsale-section">
+    <div class="container">
+      <p class="label">Now On Sale</p>
+      <h2>Current &amp; Upcoming Shows</h2>
+      <p class="bo-section-desc">Secure your seats for what's playing and what's coming next at the Jungle.</p>
+
+      <div class="bo-show-grid fade-in">
+
+        <div class="bo-show-card">
+          <div class="bo-show-img" style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1764788916057-HW3V1YKI3IKL8F1DSCZC/DFO-Press-3.jpg');"></div>
+          <div class="bo-show-body">
+            <span class="bo-show-badge bo-badge-now">Now Playing</span>
+            <h3>Dinner for One</h3>
+            <p class="bo-show-dates">April 12 &ndash; May 18, 2026</p>
+            <p class="bo-show-price">$30 &ndash; $55</p>
+            <a href="boxoffice.html" class="btn btn-primary bo-show-btn">Buy Tickets</a>
+          </div>
+        </div>
+
+        <div class="bo-show-card">
+          <div class="bo-show-img bo-show-img-placeholder">
+            <span>Coming Soon</span>
+          </div>
+          <div class="bo-show-body">
+            <span class="bo-show-badge bo-badge-soon">Coming Soon</span>
+            <h3>Spring Production</h3>
+            <p class="bo-show-dates">Dates TBA</p>
+            <p class="bo-show-price">Pricing announced soon</p>
+            <a href="visit.html" class="btn btn-outline bo-show-btn">Join Waitlist</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── Pricing & Policies ─────────────────────────────── -->
+  <section class="section bo-pricing-section">
+    <div class="container">
+      <p class="label">Pricing &amp; Policies</p>
+      <h2>Ticket Options</h2>
+      <p class="bo-section-desc">We believe everyone should be able to experience live theater. Here's how our pricing works.</p>
+
+      <div class="bo-pricing-grid fade-in">
+
+        <div class="bo-pricing-card">
+          <h4>Standard Pricing</h4>
+          <div class="bo-price-row">
+            <span class="bo-price-label">Preview Performances</span>
+            <span class="bo-price-value">$25</span>
+          </div>
+          <div class="bo-price-row">
+            <span class="bo-price-label">Weeknight (Tue &ndash; Thu)</span>
+            <span class="bo-price-value">$30 &ndash; $40</span>
+          </div>
+          <div class="bo-price-row">
+            <span class="bo-price-label">Weekend (Fri &ndash; Sun)</span>
+            <span class="bo-price-value">$40 &ndash; $55</span>
+          </div>
+        </div>
+
+        <div class="bo-pricing-card">
+          <h4>Pay As You Are</h4>
+          <p class="bo-pricing-note">Select Sunday performances</p>
+          <div class="bo-price-row">
+            <span class="bo-price-label">Sliding Scale</span>
+            <span class="bo-price-value">$15 &ndash; $95</span>
+          </div>
+          <p class="bo-pricing-fine">You choose what works for your budget. No questions asked, no proof required.</p>
+        </div>
+
+        <div class="bo-pricing-card">
+          <h4>Group Discounts</h4>
+          <p class="bo-pricing-note">10 or more guests</p>
+          <div class="bo-price-row">
+            <span class="bo-price-label">Group Rate</span>
+            <span class="bo-price-value">20% off</span>
+          </div>
+          <p class="bo-pricing-fine">Contact <a class="email-link" data-user="groups" data-domain="jungletheater.org"></a> to arrange group bookings.</p>
+        </div>
+
+        <div class="bo-pricing-card">
+          <h4>Student &amp; Senior</h4>
+          <div class="bo-price-row">
+            <span class="bo-price-label">With valid ID</span>
+            <span class="bo-price-value">$5 off</span>
+          </div>
+          <p class="bo-pricing-fine">Present your student or senior ID at the box office or mention when ordering by phone.</p>
+        </div>
+
+        <div class="bo-pricing-card">
+          <h4>Under 30</h4>
+          <div class="bo-price-row">
+            <span class="bo-price-label">Any performance</span>
+            <span class="bo-price-value">$20</span>
+          </div>
+          <p class="bo-pricing-fine">Available to anyone under 30 with valid ID. Subject to availability.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── FlexPass Promo ─────────────────────────────────── -->
+  <section class="section bo-flexpass-section">
+    <div class="container">
+      <div class="bo-flexpass-card fade-in">
+        <div class="bo-flexpass-body">
+          <p class="label">FlexPass</p>
+          <h2>The Best Way to See Theater at the Jungle</h2>
+          <p class="bo-flexpass-desc">Lock in your seats, save on every ticket, and enjoy total flexibility with a Jungle FlexPass. Choose the package that fits your season.</p>
+          <div class="bo-flexpass-options">
+            <div class="bo-flexpass-option">
+              <span class="bo-flexpass-count">3</span>
+              <span class="bo-flexpass-text">Show FlexPass<br><strong>Save up to 15%</strong></span>
+            </div>
+            <div class="bo-flexpass-option">
+              <span class="bo-flexpass-count">5</span>
+              <span class="bo-flexpass-text">Show FlexPass<br><strong>Save up to 25%</strong></span>
+            </div>
+          </div>
+          <a href="flexpass.html" class="btn btn-primary">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── Box Office Info ────────────────────────────────── -->
+  <section class="section bo-contact-section">
+    <div class="container">
+      <p class="label">Box Office Info</p>
+      <h2>Get in Touch</h2>
+      <p class="bo-section-desc">Our box office team is here to help with tickets, seating, and any questions about your visit.</p>
+
+      <div class="bo-contact-grid fade-in">
+
+        <div class="bo-contact-card">
+          <div class="bo-contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <h4>Hours</h4>
+          <p>Wednesday &ndash; Friday<br>4:30 pm &ndash; 7:30 pm</p>
+          <p class="bo-contact-note">Plus one hour before every performance. Walk-up tickets available at the door.</p>
+        </div>
+
+        <div class="bo-contact-card">
+          <div class="bo-contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.72a16 16 0 006.29 6.29l1.24-1.24a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+          <h4>Phone</h4>
+          <p><a href="tel:6128227063">612.822.7063</a></p>
+          <p class="bo-contact-note">Call during box office hours for ticket purchases and inquiries.</p>
+        </div>
+
+        <div class="bo-contact-card">
+          <div class="bo-contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <h4>Email</h4>
+          <p><a class="email-link" data-user="boxoffice" data-domain="jungletheater.org"></a></p>
+          <p class="bo-contact-note">We typically respond within one business day.</p>
+        </div>
+
+        <div class="bo-contact-card">
+          <div class="bo-contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <h4>At the Door</h4>
+          <p>2951 Lyndale Ave S<br>Minneapolis, MN 55408</p>
+          <p class="bo-contact-note">Tickets are available at the door starting one hour before curtain, subject to availability.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── Policies FAQ ───────────────────────────────────── -->
+  <section class="section bo-faq-section">
+    <div class="container">
+      <p class="label">Policies &amp; FAQ</p>
+      <h2>Common Questions</h2>
+      <p class="bo-section-desc">Everything you need to know about exchanges, accessibility, and more.</p>
+
+      <div class="bo-faq-list fade-in">
+
+        <details class="bo-faq-item">
+          <summary>Exchanges &amp; Refunds</summary>
+          <p>Tickets may be exchanged for a different performance date up to 24 hours before curtain, subject to availability. There is no additional charge for exchanges. Refunds are not available, but we are happy to help you find an alternative date that works. If you cannot attend, your ticket value can be converted to a tax-deductible donation.</p>
+        </details>
+
+        <details class="bo-faq-item">
+          <summary>Late Seating</summary>
+          <p>Latecomers are seated at the discretion of the house manager, typically at a suitable pause in the performance. Because the Jungle is an intimate space with approximately 150 seats, late arrivals can be disruptive, so we ask that patrons arrive at least 15 minutes before curtain. Doors open 30 minutes before showtime.</p>
+        </details>
+
+        <details class="bo-faq-item">
+          <summary>Will Call</summary>
+          <p>Will call tickets are available for pickup at the box office beginning one hour before the performance. Please bring a valid photo ID matching the name on the reservation. Will call closes five minutes after curtain.</p>
+        </details>
+
+        <details class="bo-faq-item">
+          <summary>Accessibility &amp; Accommodations</summary>
+          <p>The Jungle Theater is committed to providing a welcoming experience for all patrons. Our space features wheelchair accessible entrance and seating, assistive listening devices available on request, and large-print programs. For specific accommodation needs, please contact us at <a class="email-link" data-user="access" data-domain="jungletheater.org"></a> or call the box office at least 48 hours before your performance.</p>
+        </details>
+
+        <details class="bo-faq-item">
+          <summary>Gift Certificates</summary>
+          <p>Jungle Theater gift certificates are available in any amount and make a wonderful gift for the theater lover in your life. Gift certificates can be purchased at the box office, by phone, or by emailing <a class="email-link" data-user="boxoffice" data-domain="jungletheater.org"></a>. They never expire and can be applied toward any ticket purchase or FlexPass.</p>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer Photo Strip ───────────────────────────────── -->
+  <div class="footer-photo-strip">
+    <a href="season.html" class="footer-photo-card">
+      <div class="footer-photo-card-img" style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1764788916057-HW3V1YKI3IKL8F1DSCZC/DFO-Press-3.jpg');"></div>
+      <div class="footer-photo-card-content">
+        <h3>Season</h3>
+        <div class="footer-photo-card-cta"><span>See What's On</span><span>&rarr;</span></div>
+      </div>
+    </a>
+    <a href="visit.html" class="footer-photo-card">
+      <div class="footer-photo-card-img" style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1538596281419-YX9HJC81HEERZ3EL8FPB/Jungle+Exterior.jpg?format=2500w');"></div>
+      <div class="footer-photo-card-content">
+        <h3>Plan Your Visit</h3>
+        <div class="footer-photo-card-cta"><span>Directions &amp; Info</span><span>&rarr;</span></div>
+      </div>
+    </a>
+    <a href="donate.html" class="footer-photo-card">
+      <div class="footer-photo-card-img" style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1669154424169-F3VXWK389EZ58JSNKI6D/GK+Press+2.jpg?format=2500w');"></div>
+      <div class="footer-photo-card-content">
+        <h3>Support</h3>
+        <div class="footer-photo-card-cta"><span>Make a Gift</span><span>&rarr;</span></div>
+      </div>
+    </a>
+  </div>
+
+  <!-- ── Footer ──────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="font-size:1.1rem;">
+            <div class="nav-logo-mark">J</div>
+            Jungle Theater
+          </a>
+          <p>Bold live theater that connects and inspires. Located in the Lyn-Lake neighborhood of Minneapolis since 1991.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Twitter">tw</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Theater</h5>
+          <ul>
+            <li><a href="season.html">Current Season</a></li>
+            <li><a href="series.html">Series &amp; More</a></li>
+            <li><a href="boxoffice.html">Box Office</a></li>
+            <li><a href="flexpass.html">FlexPass</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Rent Our Space</h5>
+          <ul>
+            <li><a href="rent.html#main-stage">The Stage</a></li>
+            <li><a href="rent.html#studio">The Studio</a></li>
+            <li><a href="rent.html#lobby">The Lobby</a></li>
+            <li><a href="rent.html#inquiry">Make an Inquiry</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Visit</h5>
+          <ul>
+            <li><a href="visit.html">2951 Lyndale Ave S</a></li>
+            <li><a href="visit.html">Minneapolis, MN 55408</a></li>
+            <li><a href="visit.html">Plan Your Visit</a></li>
+            <li><a href="visit.html">Accessibility</a></li>
+            <li><a href="visit.html">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2025 Jungle Theater. All rights reserved.</span>
+        <span>Non-profit 501(c)(3) &middot; Minneapolis, MN</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=12"></script>
+</body>
+</html>

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>News &amp; Blog — Jungle Theater</title>
+  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="news.css?v=1" />
+</head>
+<body>
+
+  <!-- ── Navigation ─────────────────────────────────────── -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">Jungle Theater</a>
+    <ul class="nav-links">
+      <li><a href="season.html">Season</a></li>
+      <li><a href="series.html">Series &amp; More</a></li>
+      <li><a href="boxoffice.html">Box Office</a></li>
+      <li><a href="visit.html">Plan Your Visit</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="donate.html">Support</a></li>
+      <li class="nav-cta-current"><a href="news.html">News &amp; Blog</a></li>
+      <li class="nav-cta"><a href="rent.html">Rent Our Space</a></li>
+    </ul>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
+      <span class="theme-toggle-icon"></span>
+      <span class="theme-toggle-label">Light</span>
+    </button>
+    <div class="nav-hamburger" role="button" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="nav-mobile">
+    <a href="season.html">Season</a>
+    <a href="series.html">Series &amp; More</a>
+    <a href="boxoffice.html">Box Office</a>
+    <a href="visit.html">Plan Your Visit</a>
+    <a href="about.html">About</a>
+    <a href="donate.html">Support</a>
+    <a href="news.html">News &amp; Blog</a>
+    <a href="rent.html" class="nav-mobile-cta">Rent Our Space</a>
+    <button class="theme-toggle nav-mobile-theme" id="themeToggleMobile" aria-label="Toggle light/dark mode">
+      <span class="theme-toggle-icon"></span>
+      <span class="theme-toggle-label">Light</span>
+    </button>
+  </div>
+
+  <!-- ── Page Hero ──────────────────────────────────────── -->
+  <section class="page-hero news-hero">
+    <div class="container">
+      <p class="label">Season · Community · Artists</p>
+      <h1>News &amp;<br>Blog</h1>
+      <p class="news-hero-sub">Stories from the stage, the neighborhood, and the people who make the Jungle what it is.</p>
+    </div>
+  </section>
+
+  <!-- ── Filter Bar ─────────────────────────────────────── -->
+  <div class="news-filter-bar">
+    <div class="container">
+      <div class="news-filter-inner">
+        <button class="filter-btn filter-btn-active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="Season News">Season News</button>
+        <button class="filter-btn" data-filter="Press">Press</button>
+        <button class="filter-btn" data-filter="Artist Spotlights">Artist Spotlights</button>
+        <button class="filter-btn" data-filter="Community">Community</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Article Grid ───────────────────────────────────── -->
+  <section class="section-sm news-grid-section">
+    <div class="container">
+      <div class="news-grid" id="news-grid">
+
+        <!-- Article 1 -->
+        <article class="news-card fade-in" data-category="Season News">
+          <div class="news-card-accent news-accent-season"></div>
+          <div class="news-card-body">
+            <div class="news-card-meta">
+              <span class="label news-card-category">Season News</span>
+              <span class="news-card-tag">Now Playing</span>
+            </div>
+            <p class="news-card-date">November 12, 2025</p>
+            <h3 class="news-card-title">Dinner for One Returns for a Third Season</h3>
+            <p class="news-card-excerpt">Christina Baldwin's beloved holiday production comes back with new cast members, new improv surprises, and the same irresistible charm that's sold out two previous runs.</p>
+            <a href="news.html" class="news-card-link">Read More →</a>
+          </div>
+        </article>
+
+        <!-- Article 2 -->
+        <article class="news-card fade-in" data-category="Season News">
+          <div class="news-card-accent news-accent-season"></div>
+          <div class="news-card-body">
+            <div class="news-card-meta">
+              <span class="label news-card-category">Season News</span>
+            </div>
+            <p class="news-card-date">September 8, 2025</p>
+            <h3 class="news-card-title">Jungle Announces Pay As You Are Pricing for 2025/26 Season</h3>
+            <p class="news-card-excerpt">For the third consecutive year, the Jungle is letting audiences choose what they pay — because we believe the theater belongs to everyone.</p>
+            <a href="news.html" class="news-card-link">Read More →</a>
+          </div>
+        </article>
+
+        <!-- Article 3 -->
+        <article class="news-card fade-in" data-category="Artist Spotlights">
+          <div class="news-card-accent news-accent-artist"></div>
+          <div class="news-card-body">
+            <div class="news-card-meta">
+              <span class="label news-card-category news-category-artist">Artist Spotlights</span>
+            </div>
+            <p class="news-card-date">October 22, 2025</p>
+            <h3 class="news-card-title">Jim Lichtscheidl on 30 Years of Twin Cities Theater</h3>
+            <p class="news-card-excerpt">A conversation with one of the Jungle's most beloved collaborators on craft, community, and why he keeps coming back to this particular stage.</p>
+            <a href="news.html" class="news-card-link">Read More →</a>
+          </div>
+        </article>
+
+        <!-- Article 4 -->
+        <article class="news-card fade-in" data-category="Community">
+          <div class="news-card-accent news-accent-community"></div>
+          <div class="news-card-body">
+            <div class="news-card-meta">
+              <span class="label news-card-category news-category-community">Community</span>
+            </div>
+            <p class="news-card-date">August 15, 2025</p>
+            <h3 class="news-card-title">Jungle Receives Minnesota State Arts Board Grant</h3>
+            <p class="news-card-excerpt">The operating support grant from the Minnesota State Arts Board allows the Jungle to continue its mission of bold, accessible theater in the Lyn-Lake neighborhood.</p>
+            <a href="news.html" class="news-card-link">Read More →</a>
+          </div>
+        </article>
+
+        <!-- Article 5 -->
+        <article class="news-card fade-in" data-category="Press">
+          <div class="news-card-accent news-accent-press"></div>
+          <div class="news-card-body">
+            <div class="news-card-meta">
+              <span class="label news-card-category news-category-press">Press</span>
+              <span class="news-card-tag news-card-tag-press">Press</span>
+            </div>
+            <p class="news-card-date">December 10, 2025</p>
+            <h3 class="news-card-title">Talkin' Broadway: 'Dinner for One is Every Bit as Wonderful'</h3>
+            <p class="news-card-excerpt">The national theater publication calls the Jungle's holiday show 'indelible' and 'more nuanced than I had remembered — which is an extremely high bar to have surpassed.'</p>
+            <a href="news.html" class="news-card-link">Read More →</a>
+          </div>
+        </article>
+
+        <!-- Article 6 -->
+        <article class="news-card fade-in" data-category="Community">
+          <div class="news-card-accent news-accent-community"></div>
+          <div class="news-card-body">
+            <div class="news-card-meta">
+              <span class="label news-card-category news-category-community">Community</span>
+            </div>
+            <p class="news-card-date">November 28, 2025</p>
+            <h3 class="news-card-title">What Are Jungle BASH Nights?</h3>
+            <p class="news-card-excerpt">Special expansive evenings that keep the party going after the curtain falls — with themed drinks, food, and a chance to celebrate live theater with your community.</p>
+            <a href="news.html" class="news-card-link">Read More →</a>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Empty state (hidden by default) -->
+      <div class="news-empty" id="news-empty" style="display:none;">
+        <p>No articles in this category yet. Check back soon.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── Newsletter CTA ─────────────────────────────────── -->
+  <section class="news-newsletter-section">
+    <div class="container">
+      <div class="news-newsletter-card fade-in">
+        <div class="news-newsletter-text">
+          <p class="label">Stay Connected</p>
+          <h2 class="news-newsletter-heading">Stay in the Loop</h2>
+          <p class="news-newsletter-sub">Get first access to season announcements, artist spotlights, and community events.</p>
+        </div>
+        <form class="newsletter-form news-newsletter-form">
+          <input type="email" placeholder="Your email address" />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer Photo Strip ───────────────────────────────── -->
+  <div class="footer-photo-strip">
+    <a href="boxoffice.html" class="footer-photo-card">
+      <div class="footer-photo-card-img" style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1538596281419-YX9HJC81HEERZ3EL8FPB/Jungle+Exterior.jpg?format=2500w');"></div>
+      <div class="footer-photo-card-content">
+        <h3>Box Office</h3>
+        <div class="footer-photo-card-cta"><span>Get Tickets</span><span>→</span></div>
+      </div>
+    </a>
+    <a href="season.html" class="footer-photo-card">
+      <div class="footer-photo-card-img" style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1764788916057-HW3V1YKI3IKL8F1DSCZC/DFO-Press-3.jpg');"></div>
+      <div class="footer-photo-card-content">
+        <h3>What's On Stage</h3>
+        <div class="footer-photo-card-cta"><span>See the Season</span><span>→</span></div>
+      </div>
+    </a>
+    <a href="donate.html" class="footer-photo-card">
+      <div class="footer-photo-card-img" style="background-image:url('https://images.squarespace-cdn.com/content/v1/55f2fb03e4b0a0ffb3e4f7f6/1669154424169-F3VXWK389EZ58JSNKI6D/GK+Press+2.jpg?format=2500w');"></div>
+      <div class="footer-photo-card-content">
+        <h3>Support the Jungle</h3>
+        <div class="footer-photo-card-cta"><span>Donate Today</span><span>→</span></div>
+      </div>
+    </a>
+  </div>
+
+  <!-- ── Footer ──────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="font-size:1.1rem;">
+            <div class="nav-logo-mark">J</div>
+            Jungle Theater
+          </a>
+          <p>Bold live theater that connects and inspires. Located in the Lyn-Lake neighborhood of Minneapolis since 1991.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Twitter">tw</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Theater</h5>
+          <ul>
+            <li><a href="season.html">Current Season</a></li>
+            <li><a href="series.html">Series &amp; More</a></li>
+            <li><a href="boxoffice.html">Box Office</a></li>
+            <li><a href="flexpass.html">FlexPass</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Rent Our Space</h5>
+          <ul>
+            <li><a href="rent.html#main-stage">The Stage</a></li>
+            <li><a href="rent.html#studio">The Studio</a></li>
+            <li><a href="rent.html#lobby">The Lobby</a></li>
+            <li><a href="rent.html#inquiry">Make an Inquiry</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Visit</h5>
+          <ul>
+            <li><a href="visit.html">2951 Lyndale Ave S</a></li>
+            <li><a href="visit.html">Minneapolis, MN 55408</a></li>
+            <li><a href="visit.html">Plan Your Visit</a></li>
+            <li><a href="visit.html">Accessibility</a></li>
+            <li><a href="visit.html">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Jungle Theater. All rights reserved.</span>
+        <span>Non-profit 501(c)(3) · Minneapolis, MN</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=12"></script>
+  <script>
+    // ── Filter Bar Logic ──────────────────────────────────────
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const newsCards  = document.querySelectorAll('.news-card');
+    const emptyState = document.getElementById('news-empty');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        // Update active button
+        filterBtns.forEach(b => b.classList.remove('filter-btn-active'));
+        btn.classList.add('filter-btn-active');
+
+        const filter = btn.dataset.filter;
+        let visible = 0;
+
+        newsCards.forEach(card => {
+          const match = filter === 'all' || card.dataset.category === filter;
+          card.style.display = match ? '' : 'none';
+          if (match) visible++;
+        });
+
+        emptyState.style.display = visible === 0 ? '' : 'none';
+      });
+    });
+
+    // ── Newsletter subscribe feedback ─────────────────────────
+    document.querySelector('.news-newsletter-form').addEventListener('submit', e => {
+      e.preventDefault();
+      const btn = e.target.querySelector('button');
+      const input = e.target.querySelector('input');
+      btn.textContent = 'Subscribed!';
+      btn.style.background = '#2d7a4f';
+      btn.disabled = true;
+      setTimeout(() => {
+        btn.textContent = 'Subscribe';
+        btn.style.background = '';
+        btn.disabled = false;
+        input.value = '';
+      }, 4000);
+    });
+  </script>
+</body>
+</html>
